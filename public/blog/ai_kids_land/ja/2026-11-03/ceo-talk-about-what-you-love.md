@@ -3,7 +3,7 @@ title: "好きな曲の話を、AIとできる時代に。子どもに育てた�
 description: "音楽を聴きながら、AIのキャラクターと曲の話ができるアプリ「Shubiduba」が登場しました。AIは、好きなものについておしゃべりできる相手にもなりつつあります。子どもが「好き」を言葉にする力をどう育てるかを、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://ai.watch.impress.co.jp/docs/news/2152562.html"
 publishedAt: "2026-11-03T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-talk-about-what-you-love.jpg"
 hashtags: "Garoop探校,生成AI,音楽,言葉にする力,子ども教育"
 ---
 
@@ -51,6 +51,8 @@ Garoopでは、子どもたちがAIと一緒に、音楽やアニメを作る場
 * 作るにつなげる：「こんな曲が好き」が言えると、「こんな曲を作りたい」にもつながる
 
 AIは、答えを教えてくれる先生だけでなく、考えを引き出してくれる話し相手にもなれます。その使い方を、子どものうちから知っておくのは大きな力になります。
+
+![分析画面を開いたノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-2.webp)
 
 ## おうちの方にお願いしたいこと
 

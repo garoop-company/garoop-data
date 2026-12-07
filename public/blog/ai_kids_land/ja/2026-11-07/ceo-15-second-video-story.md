@@ -3,7 +3,7 @@ title: "AIで作れる動画が15秒に。子どもと一緒に作りたい「15
 description: "Googleが、AIで作れる動画の長さを10秒から15秒に延ばし、話しかけるように何度も直せる新しいモデルを公開しました。15秒あれば、始まり・まんなか・おわりのある小さな物語が作れます。子どもと一緒に楽しみたい動画づくりを、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
 publishedAt: "2026-11-07T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-15-second-video-story.jpg"
 hashtags: "Garoop探校,生成AI,動画,物語づくり,子ども教育"
 ---
 
@@ -51,6 +51,8 @@ Garoopでは、子どもたちがAIでアニメや音楽を作る場を作って
 * おわり（5秒）：どうなったか（例：どんぐりを抱えて、うれしそうにジャンプする）
 
 この3つを言葉にしてからAIに頼むと、ちゃんとお話のある動画になります。できた動画を見て、「どんぐりをもっと大きく」「最後は笑顔で」と言葉で直していく。直すたびに、自分の作品になっていきます。
+
+![スマートフォンを手に持つ](https://data.garoop.jp/garoop-asset/blog/stock/phone-2.webp)
 
 ## おうちの方にお願いしたいこと
 

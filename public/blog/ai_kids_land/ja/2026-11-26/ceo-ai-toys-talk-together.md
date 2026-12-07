@@ -3,7 +3,7 @@ title: "アメリカのニューヨーク州が「AIとおしゃべりするお�
 description: "ニューヨーク州のホークル知事が、インターネットにつながり子どもと会話するAIを入れたおもちゃの製造・販売を5年間禁止する法律に署名しました。AIと話す道具が身近になるいま、親子で決めておきたい約束を、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
 publishedAt: "2026-11-26T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-ai-toys-talk-together.jpg"
 hashtags: "Garoop探校,生成AI,AIおもちゃ,ネットの安全,親子"
 ---
 
@@ -51,6 +51,8 @@ AIとおしゃべりするのは、本当に楽しいです。話しかけると
 「幼稚園児も保護者と一緒ならOK。」（2025年9月のXより）
 
 生成AIキッズスクールのお知らせでも、小さな子は、おうちの人と一緒に参加してもらう形にしていました。AIは、大人がそばにいると、もっと楽しく、もっと安心して使えます🦘
+
+![手帳とペンと日差し](https://data.garoop.jp/garoop-asset/blog/stock/coffee-2.webp)
 
 ## 親子で決めたい、AIと話すときの4つの約束
 

@@ -3,7 +3,7 @@ title: "「物価が2％上がる」ってどういうこと？ 日銀のニュ�
 description: "日本銀行が、物価の上がり方が目標の「2％」くらいになってきたと判断した会議の主な意見を公表しました。2％ってどれくらい？ お給料とどう関係するの？ 親子でおやつの値段から考えるお金の学びを、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261030.pdf"
 publishedAt: "2026-11-11T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-two-percent-prices.jpg"
 hashtags: "Garoop探校,お金の学び,物価,日本銀行,子ども教育"
 ---
 
@@ -51,6 +51,8 @@ Garoopでは、子どもたちがAIで作品を作り、それを事業にして
 「君はAI時代に今の教育で耐えられるか😌 10歳からスタートアップ👍 まだまだ鍛錬しましょう👍」（2026年3月のXより）
 
 作ったものを人に届けようとすると、「いくらにする？」という問いに必ずぶつかります。材料はいくらかかったか、どれくらい時間を使ったか、ほかの似たものはいくらか。値段を考えることは、世の中のしくみを考えることそのものです。
+
+![机の上に広げた書類とペン](https://data.garoop.jp/garoop-asset/blog/stock/docs-1.webp)
 
 ## おうちの方にお願いしたいこと
 

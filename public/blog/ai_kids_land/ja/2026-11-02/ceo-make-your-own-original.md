@@ -3,7 +3,7 @@ title: "AIは「まね」より「自分のアイデア」が得意になって�
 description: "AIでプログラムを作る道具「Claude Code」が、既存の特定のゲームをそのまま再現しないように調整されたと報じられました。オリジナルのゲームや、自分のデザインで作るゲームは引き続き作れます。子どもがAIでものづくりをするときに大切にしたい「自分のアイデアで作る」ことを、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.gamebusiness.jp/article/2026/10/31/28522.html"
 publishedAt: "2026-11-02T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-make-your-own-original.jpg"
 hashtags: "Garoop探校,生成AI,オリジナル,子ども教育"
 ---
 
@@ -40,6 +40,8 @@ Garoopの子ども向けサービスは、はじめから「自分だけの作�
 「子供にAIコンテンツ作ってもらってここに掲載したいので、興味ある子供さん募集中です」（2025年9月のXより）
 
 子どもたちの作品を見ていると、いちばん輝くのは、その子にしか思いつかないアイデアが入っているところです。好きな動物、住んでいる町、家族の口ぐせ。そういう「自分のもの」が入ると、AIで作った作品でも、ちゃんとその子の作品になります。
+
+![分析画面を開いたノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-2.webp)
 
 ## 「まね」と「ヒント」はちがう
 

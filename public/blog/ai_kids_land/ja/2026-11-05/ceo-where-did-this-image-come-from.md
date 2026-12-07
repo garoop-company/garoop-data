@@ -3,7 +3,7 @@ title: "AIで作った画像を見分ける道具が登場。子どもと一緒�
 description: "AIで作られた画像を高い精度で見分けるという道具が、米国のスタートアップから発表されました。AIで画像を作るのも、見分けるのも、どんどん簡単になっています。子どもと一緒に身につけたい「どこから来た画像か」を考える習慣を、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.itmedia.co.jp/aiplus/article/2611/05/2000002892/"
 publishedAt: "2026-11-05T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-where-did-this-image-come-from.jpg"
 hashtags: "Garoop探校,生成AI,画像,ネットの安全,子ども教育"
 ---
 
@@ -51,6 +51,8 @@ AIで絵や写真のような画像を作るのは、もう当たり前になり
 * だれかに見せる前に：シェアする前に、おうちの人と一緒に確かめる
 
 この3つができると、びっくりする画像を見ても、あわてずにすみます。そして、自分がAIで画像を作ったときは、「AIで作ったよ」と一言そえる。作る人も見る人も、正直でいられると、ネットはもっと楽しい場所になります。
+
+![分析画面を開いたノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-2.webp)
 
 ## おうちの方にお願いしたいこと
 

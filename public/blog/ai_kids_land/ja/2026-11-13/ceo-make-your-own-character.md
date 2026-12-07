@@ -3,7 +3,7 @@ title: "名前を言わなくても、AIは有名なキャラクターに似た�
 description: "ソニーAIなどの研究者が、14の画像生成AIを調べた結果、名前を出さずに見た目の特徴だけを伝えても、すでにあるキャラクターだと分かる絵ができることがあると報告しました。AIで絵を作るときに親子で知っておきたいことと、自分だけのキャラクターの作り方を、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.itmedia.co.jp/news/article/2611/09/2000002982/"
 publishedAt: "2026-11-13T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-make-your-own-character.jpg"
 hashtags: "Garoop探校,生成AI,キャラクター,著作権,子ども教育"
 ---
 
@@ -46,6 +46,8 @@ Garoopには、カンガルーのキャラクター「ガルちゃん」がい�
 「うちのキャラ『ガルちゃん』のVtuberモデル作ってる」（2025年7月のXより）
 
 自分たちのキャラクターだから、いろんな表情を作ったり、動かしたりして、思いきり遊べます。自分で考えたキャラクターは、だれにも遠慮せずに、どこまでも育てられる。それが、いちばん楽しいところです🦘
+
+![Garoop Land](https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-land-1200x630.png)
 
 ## 「自分だけのキャラクター」の作り方
 

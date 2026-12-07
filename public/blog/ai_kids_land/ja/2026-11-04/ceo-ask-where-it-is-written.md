@@ -3,7 +3,7 @@ title: "AIが教科書を読んで、答えの「出どころ」まで教えて�
 description: "GoogleのGemini Notebookで、数百冊の教科書を無料で追加できるようになりました。AIの答えには出典が示され、教科書の該当箇所にすぐ飛べます。AIで学ぶ時代に子どもに身につけてほしい「どこに書いてある？」と確かめる習慣を、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.watch.impress.co.jp/docs/news/2152548.html"
 publishedAt: "2026-11-04T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-ask-where-it-is-written.jpg"
 hashtags: "Garoop探校,生成AI,学び,調べ学習,子ども教育"
 ---
 
@@ -51,6 +51,8 @@ AIはとても上手に答えてくれます。でも、ときどき間違える
 * 自分で読む：元のところを読んで、AIの答えと同じか確かめる
 
 この3つめまでできると、AIは「答えを教えてくれる機械」から、「調べるのを手伝ってくれる相棒」に変わります。調べ学習や自由研究でも、出どころを書ける子は、発表がぐっと強くなります。
+
+![机の上に広げた書類とペン](https://data.garoop.jp/garoop-asset/blog/stock/docs-1.webp)
 
 ## おうちの方にお願いしたいこと
 

@@ -3,7 +3,7 @@ title: "AIが作ったスライドを、その場で「直せる」ようにな�
 description: "Googleは10月29日、Geminiで作ったPDFやスライドを、チャット画面の上でそのまま見て直せる機能を発表しました。「決める・試す・直す・発表する」を大事にしているGaroop探校の代表・山下大貴が、子どもの発表資料づくりがどう変わるかを書きます。"
 sourceUrl: "https://www.itmedia.co.jp/aiplus/article/2610/30/2000002757/"
 publishedAt: "2026-10-31T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-gemini-slides-fix-and-present.jpg"
 hashtags: "Garoop探校,生成AI,発表,子ども教育"
 ---
 
@@ -43,6 +43,8 @@ Googleは2026年10月29日（現地時間）、AIチャット「Gemini」で作�
 「Gemini StoryBook ちょとイラストが悪いけど音声はなかなか」（2025年8月のXより）
 
 AIで絵本を作ってみたときも、「ここはいい、ここはもう少し」と見比べるところから、次の工夫が生まれました。AIが作ったものを、そのまま使わずに自分の目で直す。この習慣が、AI時代のいちばんの力やと思っています。
+
+![分析画面を開いたノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-2.webp)
 
 ## AIで発表資料を作るときの進め方
 

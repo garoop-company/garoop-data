@@ -3,7 +3,7 @@ title: "政府がサイバー対応の特設サイトを開設。子どもと一
 description: "2026年10月30日、政府は個人情報の漏えいなどサイバー攻撃の被害が相次いでいることを受け、相談窓口や注意喚起をまとめた「サイバー対応特設サイト」を開設しました。子どもがAIやネットでものづくりをする時代に、家族で決めておきたい3つのルールを、株式会社Garoop代表・山下大貴が書きます。"
 sourceUrl: "https://www.jiji.com/jc/article?k=2026103000374&g=eco"
 publishedAt: "2026-10-30T19:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-cyber-site-family-rules.jpg"
 hashtags: "Garoop探校,サイバーセキュリティ,子ども教育,生成AI"
 ---
 
@@ -38,6 +38,8 @@ hashtags: "Garoop探校,サイバーセキュリティ,子ども教育,生成AI"
 子どもたちがAIで絵を描いたり、ゲームを作ったり、作品を発表したりする時代です。作る力と同じくらい、自分の作品やアカウントを守る力も、これからの大事な力やと思っています。
 
 そして、守る力のいちばんの土台は、むずかしい知識ではありません。「困ったときに、すぐ大人に言えること」です。
+
+![分析画面を開いたノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-2.webp)
 
 ## 家族で決めておきたい「ネットで困ったときの3つ」
 

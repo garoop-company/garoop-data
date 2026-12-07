@@ -3,7 +3,7 @@ title: "InstagramがAIで「本当は10代かも」を見分けて守る仕組�
 description: "Metaが、Instagramで大人として登録していても、AIで10代とみられる人には「ティーンアカウント」の守りの設定を当てる取り組みを、日本でも始めました。AIが子どもを守る時代に、親子で決めておきたいSNSの約束を、Garoop探校の代表・山下大貴が書きます。"
 sourceUrl: "https://www.itmedia.co.jp/news/article/2611/10/2000003056/"
 publishedAt: "2026-11-12T10:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/school-ceo-ai-guards-teen-accounts.jpg"
 hashtags: "Garoop探校,ネットの安全,SNS,生成AI,子ども教育"
 ---
 
@@ -45,6 +45,8 @@ Garoopでは、子どもたちがAIで作った作品を発表できる場を作
 「子供にAIコンテンツ作ってもらってここに掲載したいので、興味ある子供さん募集中です😊 LINEかSlackかDiscordでサポートします。」（2025年9月のXより）
 
 作品を外に出すときは、名前や顔、住んでいる場所が分からない形にする。やりとりは、おうちの方が見える場所でする。この2つを、ずっと大事にしてきました。
+
+![データを表示したノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-1.webp)
 
 ## おうちで決めたい、SNSを使うときの3つの約束
 
