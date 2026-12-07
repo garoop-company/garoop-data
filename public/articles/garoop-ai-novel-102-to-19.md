@@ -3,7 +3,7 @@ title: "毎日AIで102話。それを全部やめて、19巻に絞りました"
 description: "今回は、ガルちゃんを主人公にした小説サイト「Garoop Novel」で、AIに毎日書かせる仕組みをやめた話を書きます。まず、子どもと本の距離の話から。"
 sourceUrl: "https://current.ndl.go.jp/car/286837"
 publishedAt: "2026-11-26T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ai-novel-102-to-19.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ai-novel-102-to-19.jpg?v=2a363efb"
 hashtags: "Garoop公式ブログ,生成AI,AI小説,ガルちゃん,子どもとAI"
 ---
 こんにちは。株式会社Garoop（ガループ）です。

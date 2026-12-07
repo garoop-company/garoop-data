@@ -3,7 +3,7 @@ title: "小学生起業の最大の壁は「親」：塾と偏差値の外にあ
 description: "小学生起業を阻む最大の壁は、子どもではなく親の教育観かもしれません。AI時代に偏差値より大切になる力について、Garoop代表・山下大貴が考えます。小学生起業連載の第9回です。"
 sourceUrl: "https://note.com/garoop/n/n7be76cc4a46a"
 publishedAt: "2026-09-22T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-parents-wall.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-parents-wall.jpg?v=a8ac6bf5"
 hashtags: "小学生起業,子育て,AI教育,習い事,保護者"
 faq1Question: "小学生起業の最大の壁は何ですか？"
 faq1Answer: "子どもは塾に行くもの、いい学校に入ることが正解、という親の無意識の教育観です。これが子どもの挑戦の幅を狭めてしまうことがあります。"

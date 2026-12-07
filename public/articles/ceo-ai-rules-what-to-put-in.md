@@ -3,7 +3,7 @@ title: "AIを禁止するより、「入れていい情報」を決める。生�
 description: "大手メーカーで、利用を禁止していた外部の生成AIに約33万4千人分の個人情報がアップロードされたと公表されました。AIを毎日の仕事の中心に置いているGaroopが、禁止ではなく「使う道具」と「入れていい情報」を決めて動いている理由を、代表・山下大貴が紹介します。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-31T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-ai-rules-what-to-put-in.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-ai-rules-what-to-put-in.jpg?v=5cc6f44c"
 hashtags: "生成AI,情報管理,セキュリティ,AI活用,経営"
 faq1Question: "どんなニュースがあったのですか？"
 faq1Answer: "2026年10月23日、大手メーカーのグループ会社が、人事システムの導入プロジェクトのメンバーが、利用を禁止していた外部の生成AIサービスに従業員や家族など約33万4千人分の個人情報をアップロードしたと公表しました。外部からの攻撃ではなく、社内ルールの違反によるものとされています。"

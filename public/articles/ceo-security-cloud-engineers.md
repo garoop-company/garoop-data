@@ -3,7 +3,7 @@ title: "情報流出が昨年の2.6倍に。PHPを使わず、AWSやVercelに土
 description: "サイト経由の攻撃が急増し、情報流出の公表は今年すでに昨年1年間の2.6倍。GaroopはPHPを使わず、サーバーはAWSやVercelなどのクラウドに任せ、アプリ・設定・アカウントはエンジニアが自分たちで見ています。その分担の考え方を代表・山下大貴が紹介します。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-28T12:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-cloud-engineers.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-cloud-engineers.jpg?v=7c9860d9"
 hashtags: "セキュリティ,AWS,Vercel,責任共有モデル,エンジニア"
 faq1Question: "最近、情報流出はどれくらい増えていますか？"
 faq1Answer: "時事通信が2026年10月27日に報じたマクニカの集計では、情報流出やその恐れが公表された事案は今年すでに216件で、昨年1年間の2.6倍です。外部から使えるウェブサイトやアプリを経由した攻撃が急増しているとされています。"

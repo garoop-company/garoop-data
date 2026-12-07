@@ -3,7 +3,7 @@ title: "鍛校の4つの鍛錬：ChatGPT・Gemini・Codexで毎週1アウトプ�
 description: "Garoop 鍛校のカリキュラム「4つの鍛錬」を紹介します。生成AI道場、商い鍛校、開発鍛校、メンタリティ鍛錬で、小学生が何をどう鍛えるのかを代表・山下大貴が解説します。小学生起業連載の第14回です。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-09T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko-four-trainings.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko-four-trainings.jpg?v=8a7419f6"
 hashtags: "小学生起業,Garoop鍛校,ChatGPT,Gemini,Codex"
 faq1Question: "Garoop 鍛校ではどんなことを学びますか？"
 faq1Answer: "生成AI道場、商い鍛校、開発鍛校、メンタリティ鍛錬の4つの鍛錬があります。AIでの作品づくり、バーチャル会社の運営、ホームページやプロダクトの開発、折れない心を鍛えます。"

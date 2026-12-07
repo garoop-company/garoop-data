@@ -3,7 +3,7 @@ title: "人が減っていく県で、全国向けのサービスを作ってい
 description: "今回は「なぜ本社を長崎に置いているのか」について書きます。長崎県の人口減少率は1.45％。全国で9番目に大きく、前年の1.39％（12番目）から悪化しました。転出が転入を上回る「社会減」は5,419人で全国6番目です。"
 sourceUrl: "https://news.yahoo.co.jp/articles/8a2587b16887a6fedeb589b89b3cdc1031e9a2f4"
 publishedAt: "2026-08-25T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-nagasaki-dejima.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-nagasaki-dejima.jpg?v=86be170f"
 hashtags: "Garoop公式ブログ,地方創生,長崎,生成AI,スタートアップ"
 ---
 こんにちは。株式会社Garoop（ガループ）です。

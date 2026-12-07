@@ -3,7 +3,7 @@ title: "「たまたま」を言い訳にしない。子どもの鍛錬に、私
 description: "今回は、子どもの鍛錬で私たちが大事にしている「真の実力」という考え方について書きます。1回の勝ち負けには、運が混ざります。でも、回数を重ねると運はならされて、実力の差が数字に出てきます。これを大きなデータで確かめた研究があります。"
 sourceUrl: "https://www.nber.org/papers/w17023"
 publishedAt: "2026-11-27T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kids-training-true-skill.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kids-training-true-skill.jpg?v=32f916ea"
 hashtags: "Garoop公式ブログ,子どもの教育,生成AI,起業,10歳からスタートアップ"
 ---
 こんにちは。株式会社Garoop（ガループ）です。

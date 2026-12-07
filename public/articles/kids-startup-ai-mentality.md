@@ -3,7 +3,7 @@ title: "「AIを下に見るな」：AI時代の子どもに必要なのは、�
 description: "AIはすぐに人を追い抜く。だからこそ子どもに必要なのは、AIを使いこなす発想と、微動だにしない志です。小学生起業連載の最終回として、Garoop代表・山下大貴が考えをまとめます。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-20T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-mentality.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-mentality.jpg?v=c2922449"
 hashtags: "小学生起業,生成AI,メンタリティ,AI時代,10歳起業"
 faq1Question: "AI時代の子どもに一番必要な力は何ですか？"
 faq1Answer: "モチベーションと気合い、そしてぶれない志です。生成AIを使うことで発達の速度は上がりますが、それを続ける心が一番大事だと考えています。"

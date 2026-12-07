@@ -3,7 +3,7 @@ title: "人件費を理由にした値上げが、過去最高の51.5％に。�
 description: "帝国データバンクの調べで、2026年の飲食料品の値上げのうち、人件費を理由にしたものが51.5％と過去最高になりました。人の時間の価値が上がる時代に、会社はどう伸ばすか。AIを毎日の仕事の真ん中に置く株式会社Garoopの代表・山下大貴が書きます。"
 sourceUrl: "https://www.tdb.co.jp/report/economic/20261030-neage26y11/"
 publishedAt: "2026-11-07T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-labor-cost-and-ai.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-labor-cost-and-ai.jpg?v=04e9d4db"
 hashtags: "生成AI,人件費,物価,生産性,経営"
 faq1Question: "人件費を理由にした値上げは、どれくらい増えていますか？"
 faq1Answer: "帝国データバンクの調べでは、2026年の飲食料品の値上げのうち、賃上げなどの人件費を理由にしたものは51.5％で、過去最高でした。原材料高（91.7％）やエネルギー（63.9％）とあわせて、複数の理由が重なっています。2026年の値上げは1月〜12月の判明分で2万327品目です（帝国データバンク、2026年10月30日）。"

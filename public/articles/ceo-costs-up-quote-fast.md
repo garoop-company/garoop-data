@@ -3,7 +3,7 @@ title: "企業どうしの取引の値段が、1年で7.1％上がった。仕�
 description: "日本銀行の調べで、2026年10月の国内企業物価指数は前年より7.1％上がり、輸入物価は円で見て24.8％上がりました。仕入れや外注の値段が動きやすい時代に、会社はどう備えるか。AIで見積もりと値段の見直しを速くしている株式会社Garoopの代表・山下大貴が書きます。"
 sourceUrl: "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2610.pdf"
 publishedAt: "2026-11-12T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-costs-up-quote-fast.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-costs-up-quote-fast.jpg?v=efde7860"
 hashtags: "企業物価,物価,見積もり,生成AI,経営"
 faq1Question: "2026年10月の企業物価指数は、どれくらい上がりましたか？"
 faq1Answer: "日本銀行が2026年11月12日に公表した速報では、国内企業物価指数は前の月より0.7％、前の年より7.1％上がりました。輸入物価指数は円で見て前の年より24.8％、輸出物価指数は16.7％上がっています（日本銀行「企業物価指数（2026年10月速報）」）。"

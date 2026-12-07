@@ -3,7 +3,7 @@ title: "KPIを出生率に置きました。理想からではなく、採算か
 description: "今回は「なぜ会社のKPIを出生率に置いたのか」について書きます。先に断っておくと、これは志の話ではありません。事業が20年後に存在しているかどうかの話です。"
 sourceUrl: "https://garoop.jp/articles"
 publishedAt: "2026-08-01T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kpi-birth-rate.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kpi-birth-rate.jpg?v=0f1fc8f9"
 hashtags: "Garoop公式ブログ,生成AI,子ども,起業,少子化,地方創生"
 ---
 こんにちは。株式会社Garoop（ガループ）です。

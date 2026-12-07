@@ -3,7 +3,7 @@ title: "日本への攻撃報告が3か月で48%増えた：小さな会社で�
 description: "日本の組織を狙う攻撃の報告は、2026年4〜6月の621件から7〜9月は918件に増えました。パスワードのArgon2id化、reCAPTCHA、依存パッケージの更新など、Garoopが10月に実際にやった4つの対策を代表・山下大貴が紹介します。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T15:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-small-company.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-small-company.jpg?v=a9a23776"
 hashtags: "サイバーセキュリティ,中小企業,パスワード,Argon2id,AI活用"
 faq1Question: "日本へのサイバー攻撃はどれくらい増えていますか？"
 faq1Answer: "Recorded Futureの2026年10月22日のレポートによると、日本の組織を狙った攻撃の報告は2026年第2四半期の621件から第3四半期の918件へ、約48%増えました。"

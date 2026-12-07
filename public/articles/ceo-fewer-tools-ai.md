@@ -3,7 +3,7 @@ title: "道具を減らしてAIに寄せたら、会社が速くなった：2026
 description: "2026年、Garoopは契約しているツールを減らし、仕事をAIに寄せました。勧めている道具はCodex／Claude Code・GitHub・Vercel・NotebookLMの4つだけ。社内の仕事を手順書にしてAIに任せるやり方を、代表・山下大貴が紹介します。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fewer-tools-ai.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fewer-tools-ai.jpg?v=57f9e898"
 hashtags: "生成AI,ClaudeCode,NotebookLM,業務効率化,スタートアップ"
 faq1Question: "Garoopが勧めているAIの道具は何ですか？"
 faq1Answer: "Codex（またはClaude Code）、GitHub、Vercel、NotebookLMの4つです。AIにコードを書いてもらい、GitHubに保存し、Vercelで公開し、資料はNotebookLMでまとめます。"

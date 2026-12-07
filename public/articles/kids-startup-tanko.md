@@ -3,7 +3,7 @@ title: "Garoop 鍛校とは：教えない、鍛える。10歳からの修行場
 description: "長崎・福岡を拠点に、子どもたちが生成AIを武器に商いと人格を鍛える「Garoop 鍛校」。教えずに鍛える理由と、入門から事業化までの3つのフェーズを代表・山下大貴が紹介します。小学生起業連載の第13回です。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-06T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko.jpg?v=253d19db"
 hashtags: "小学生起業,Garoop鍛校,生成AI,10歳起業,長崎"
 faq1Question: "Garoop 鍛校とは何ですか？"
 faq1Answer: "長崎・福岡を拠点に、子どもたちが生成AIを武器として使いこなし、商いと人格を同時に鍛える修行場です。人格・事業・AIを同時に鍛えることを目指しています。"

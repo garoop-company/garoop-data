@@ -3,7 +3,7 @@ title: "スマホ1台、月300円から：生成AIキッズスクールを始め
 description: "Garoopが始めた生成AIのオンラインキッズスクール。スマホやiPadだけで、アニメ・音楽・漫才の創作を体験できます。始めた理由と内容を代表・山下大貴が紹介します。小学生起業連載の第6回です。"
 sourceUrl: "https://note.com/garoop/n/n1db5efba2c79"
 publishedAt: "2026-09-11T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-kids-school.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-kids-school.jpg?v=42b7b1f0"
 hashtags: "小学生起業,生成AI,キッズスクール,オンライン習い事,AI教育"
 faq1Question: "Garoopの生成AIキッズスクールはどんな内容ですか？"
 faq1Answer: "スマホやiPadを使い、生成AIでアニメ・音楽・漫才などの作品をつくる体験ができるオンラインのスクールです。"

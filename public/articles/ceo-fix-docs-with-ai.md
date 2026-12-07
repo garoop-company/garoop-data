@@ -3,7 +3,7 @@ title: "資料は「作る」より「直す」に時間がかかる。Geminiが
 description: "Googleが、Geminiのチャット画面でGoogleスライドやドキュメントなどを作り、そのまま直せる機能を発表しました。スライド全体をまとめて直す機能も加わります。道具をGoogleに寄せてきた株式会社Garoopの代表・山下大貴が、AI時代の資料づくりの考え方を書きます。"
 sourceUrl: "https://kn.itmedia.co.jp/kn/article/2611/04/2000002816/"
 publishedAt: "2026-11-05T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fix-docs-with-ai.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fix-docs-with-ai.jpg?v=d26e4b4b"
 hashtags: "生成AI,Gemini,資料作成,働き方,経営"
 faq1Question: "Geminiの新しい機能で、何ができるようになりましたか？"
 faq1Answer: "Geminiのチャット画面で、Googleスライド、スプレッドシート、ドキュメントなどのファイルを作り、そのまま直せるようになりました（2026年10月29日発表）。また、Googleスライドでは、横の画面から頼むだけでスライド全体の内容や見た目をまとめて直せる機能も発表されています（10月30日発表。始めは英語のみ）（キーマンズネット、2026年11月4日）。"

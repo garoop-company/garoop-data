@@ -3,7 +3,7 @@ title: "日本だからこそ、小学生起業は世界で戦える：規制と
 description: "欧米では未成年のSNSやAI利用に厳しい規制がある一方、日本はまだ柔軟で治安も良い。小学生起業に日本が向いている理由をGaroop代表・山下大貴が解説します。小学生起業連載の第8回です。"
 sourceUrl: "https://note.com/garoop/n/n7be76cc4a46a"
 publishedAt: "2026-09-18T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-japan-advantage.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-japan-advantage.jpg?v=daa4c765"
 hashtags: "小学生起業,子供起業,生成AI,日本の強み,スタートアップ教育"
 faq1Question: "なぜ日本は小学生起業に向いているのですか？"
 faq1Answer: "欧米に比べて、子どものオンライン活動やAI利用に関する規制がまだ柔軟であり、さらに治安が良く子どもが安心して集まれる環境があるからです。"

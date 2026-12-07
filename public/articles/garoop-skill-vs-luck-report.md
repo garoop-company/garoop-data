@@ -3,7 +3,7 @@ title: "「先月比+0.59点、改善しています」——その報告、誤�
 description: "今回は、自社で出しているレポートを自分たちで検算したら、いくつかの数字が「成果」ではなく「誤差」だったという話を書きます。あまり気持ちのいい発見ではありませんでしたが、直し方まで見えたので残しておきます。"
 sourceUrl: "https://zenn.dev/bloomblock_blog/articles/llm-nondeterminism"
 publishedAt: "2026-08-27T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-skill-vs-luck-report.jpg"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-skill-vs-luck-report.jpg?v=346b541b"
 hashtags: "Garoop公式ブログ,生成AI,AIO,データ分析,スタートアップ,地方創生"
 ---
 こんにちは。株式会社Garoop（ガループ）です。
