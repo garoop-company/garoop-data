@@ -3,7 +3,7 @@ title: "AIの文章に「見えない印」がつく時代。Garoopは、AIと�
 description: "AnthropicのClaudeが、生成した文章に目に見えない電子透かしを入れる取り組みを広げています。EUのAI法に合わせた動きです。AIで書いたかどうかが分かる時代に、会社はどう向き合うか。AIを毎日の仕事に使う株式会社Garoopの代表・山下大貴が書きます。"
 sourceUrl: "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
 publishedAt: "2026-11-04T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-say-made-with-ai.jpg"
 hashtags: "生成AI,AI透明性,Claude,経営,エンジニア"
 faq1Question: "Claudeの「見えない印」とは何ですか？"
 faq1Answer: "対応するClaudeのモデルが書いた文章に入る、目に見えない電子透かしです。文章の意味や読みやすさは変わりません。画像などのファイルには、作られた経緯を示す「コンテンツクレデンシャル」という情報が付きます。EUのAI法の透明性に関する行動規範に合わせた取り組みです（Anthropicのヘルプページより）。"
@@ -45,6 +45,8 @@ Garoopは、AIを毎日の仕事の真ん中に置いている会社です。そ
 > 「ClaudeCodeサイコー」（2026年8月のXより）
 
 AIを使っていることは、僕たちにとって隠すことではなく、強みです。速く作れる。たくさん試せる。そのぶん、確かめる時間を増やせます。
+
+![書き込みの多いメモと資料](https://data.garoop.jp/garoop-asset/blog/stock/docs-3.webp)
 
 ## Garoopが決めている3つのこと
 

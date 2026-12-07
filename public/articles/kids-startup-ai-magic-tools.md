@@ -3,7 +3,7 @@ title: "生成AIは子どもの「魔法の道具」：ChatGPT・Suno・画像�
 description: "小学生が起業に使える生成AIを、ChatGPT・Suno AI・画像生成AIの3つに分けて紹介します。Garoop代表・山下大貴による小学生起業連載の第4回です。"
 sourceUrl: "https://note.com/garoop/n/nb9b1a6a4af26"
 publishedAt: "2026-09-04T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-magic-tools.jpg"
 hashtags: "小学生起業,生成AI,ChatGPT,Suno,画像生成AI"
 faq1Question: "小学生の起業にはどの生成AIが使えますか？"
 faq1Answer: "お話づくりやキャッチコピーにはChatGPT、歌づくりにはSuno AI、イラストには画像生成AIが使えます。組み合わせることで、作品をひとりで形にできます。"
@@ -41,6 +41,8 @@ Garoopでは、子ども向けの説明でこれを「AI社長大作戦」と呼
 「空飛ぶネコ」「虹色のドラゴン」のように、言葉でお願いするだけで絵を描いてくれます。
 
 この仲間たちがいれば、「こんなのあったらいいな」がどんどん形になっていきます。
+
+![会議室での打ち合わせ](https://data.garoop.jp/garoop-asset/blog/stock/meeting-1.webp)
 
 ## 主役はAIじゃなくて、きみ
 

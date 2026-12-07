@@ -10,12 +10,27 @@
   ],
   "items": [
     {
+      "slug": "garoop-kids-training-true-skill",
+      "title": "「たまたま」を言い訳にしない。子どもの鍛錬に、私たちが「真の実力」という考え方を持ち込んだ理由",
+      "sourceUrl": "https://www.nber.org/papers/w17023",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "description": "今回は、子どもの鍛錬で私たちが大事にしている「真の実力」という考え方について書きます。1回の勝ち負けには、運が混ざります。でも、回数を重ねると運はならされて、実力の差が数字に出てきます。これを大きなデータで確かめた研究があります。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kids-training-true-skill.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "子どもの教育",
+        "生成AI",
+        "起業",
+        "10歳からスタートアップ"
+      ]
+    },
+    {
       "slug": "ceo-careful-not-slow",
       "title": "「丁寧に」は「ゆっくり」ではない。日銀の審議委員の言葉から考える、金利のある時代にGaroopが「速く、丁寧に」決める理由",
       "sourceUrl": "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm",
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "description": "日本銀行の田村直樹審議委員が2026年11月26日、山梨県での懇談会で「丁寧に」行う見極めは「ゆっくり」を意味しないと話しました。金利のある時代に、小さな会社はどう決めて、どう動くか。株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-careful-not-slow.jpg",
       "hashtags": [
         "経営",
         "金利",
@@ -25,12 +40,27 @@
       ]
     },
     {
+      "slug": "garoop-ai-novel-102-to-19",
+      "title": "毎日AIで102話。それを全部やめて、19巻に絞りました",
+      "sourceUrl": "https://current.ndl.go.jp/car/286837",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "description": "今回は、ガルちゃんを主人公にした小説サイト「Garoop Novel」で、AIに毎日書かせる仕組みをやめた話を書きます。まず、子どもと本の距離の話から。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ai-novel-102-to-19.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "生成AI",
+        "AI小説",
+        "ガルちゃん",
+        "子どもとAI"
+      ]
+    },
+    {
       "slug": "ceo-non-engineers-build-with-ai",
       "title": "エンジニアがいない部門が、AIで業務アプリを2〜3か月で作った。JR九州の内製の話から考える、Garoopが「作れる人」を増やす理由",
       "sourceUrl": "https://kn.itmedia.co.jp/kn/article/2611/13/2000003142/",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "description": "JR九州の運輸部門や営業部門が、Geminiを使って業務アプリやページを自分たちで作り、外に頼めば半年から1年かかる開発を2〜3か月で終えたと紹介されました。だれもがAIで作れる時代に、会社はどう育つか。株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-non-engineers-build-with-ai.jpg",
       "hashtags": [
         "生成AI",
         "内製化",
@@ -45,7 +75,7 @@
       "sourceUrl": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2610.pdf",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "description": "日本銀行の調べで、2026年10月の国内企業物価指数は前年より7.1％上がり、輸入物価は円で見て24.8％上がりました。仕入れや外注の値段が動きやすい時代に、会社はどう備えるか。AIで見積もりと値段の見直しを速くしている株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-costs-up-quote-fast.jpg",
       "hashtags": [
         "企業物価",
         "物価",
@@ -60,7 +90,7 @@
       "sourceUrl": "https://www.itmedia.co.jp/aiplus/article/2611/10/2000003061/",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "description": "AnthropicがClaudeの最上位モデル「Claude Fable 5.2」を発表し、あわせてモデルの選び方も解説しました。まずは標準のモデルで試し、仕事の大きさに合わせて切り替える。AIを毎日の仕事に使う株式会社Garoopの代表・山下大貴が、道具の使い分けについて書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-pick-ai-by-the-job.jpg",
       "hashtags": [
         "生成AI",
         "Claude",
@@ -75,7 +105,7 @@
       "sourceUrl": "https://www.tdb.co.jp/report/economic/20261030-neage26y11/",
       "publishedAt": "2026-11-07T00:00:00.000Z",
       "description": "帝国データバンクの調べで、2026年の飲食料品の値上げのうち、人件費を理由にしたものが51.5％と過去最高になりました。人の時間の価値が上がる時代に、会社はどう伸ばすか。AIを毎日の仕事の真ん中に置く株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-labor-cost-and-ai.jpg",
       "hashtags": [
         "生成AI",
         "人件費",
@@ -90,7 +120,7 @@
       "sourceUrl": "https://kn.itmedia.co.jp/kn/article/2611/04/2000002816/",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "description": "Googleが、Geminiのチャット画面でGoogleスライドやドキュメントなどを作り、そのまま直せる機能を発表しました。スライド全体をまとめて直す機能も加わります。道具をGoogleに寄せてきた株式会社Garoopの代表・山下大貴が、AI時代の資料づくりの考え方を書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fix-docs-with-ai.jpg",
       "hashtags": [
         "生成AI",
         "Gemini",
@@ -105,7 +135,7 @@
       "sourceUrl": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "description": "AnthropicのClaudeが、生成した文章に目に見えない電子透かしを入れる取り組みを広げています。EUのAI法に合わせた動きです。AIで書いたかどうかが分かる時代に、会社はどう向き合うか。AIを毎日の仕事に使う株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-say-made-with-ai.jpg",
       "hashtags": [
         "生成AI",
         "AI透明性",
@@ -120,7 +150,7 @@
       "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261102de69780",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "description": "大手の家電量販店の通販サイトで、約700万件の個人情報の漏えいが発表されました。カード情報は、そのサイトでは持っていなかったため含まれていないとされています。「持たない情報は漏れない」という考え方を、AIでサービスを作る株式会社Garoopの代表・山下大貴が書きます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-hold-less-data.jpg",
       "hashtags": [
         "セキュリティ",
         "個人情報",
@@ -135,7 +165,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "description": "日本経済新聞の集計では、9月以降の約1カ月で延べ3億人超の個人情報の漏洩が公表され、攻撃へのAIの関与が疑われる事例もありました。攻撃が速くなるなら、守りも速くする。AIを毎日の仕事に使うGaroopが守りでやっていることを、代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-defense-with-ai.jpg",
       "hashtags": [
         "セキュリティ",
         "生成AI",
@@ -150,7 +180,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-31T00:00:00.000Z",
       "description": "大手メーカーで、利用を禁止していた外部の生成AIに約33万4千人分の個人情報がアップロードされたと公表されました。AIを毎日の仕事の中心に置いているGaroopが、禁止ではなく「使う道具」と「入れていい情報」を決めて動いている理由を、代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-ai-rules-what-to-put-in.jpg",
       "hashtags": [
         "生成AI",
         "情報管理",
@@ -165,7 +195,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-30T09:00:00.000Z",
       "description": "2026年10月30日、日銀は政策金利を1.25%で据え置き、基調的な物価上昇率が2%目標と「おおむね整合的な水準」に達したと表明しました。インフレとAIをセットで見てきた代表・山下大貴が、金利のある世界でGaroopがやっていることを紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-boj-2percent-small-company.jpg",
       "hashtags": [
         "金融",
         "日銀",
@@ -180,7 +210,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-28T03:00:00.000Z",
       "description": "サイト経由の攻撃が急増し、情報流出の公表は今年すでに昨年1年間の2.6倍。GaroopはPHPを使わず、サーバーはAWSやVercelなどのクラウドに任せ、アプリ・設定・アカウントはエンジニアが自分たちで見ています。その分担の考え方を代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-cloud-engineers.jpg",
       "hashtags": [
         "セキュリティ",
         "AWS",
@@ -195,7 +225,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-26T06:00:00.000Z",
       "description": "日本の組織を狙う攻撃の報告は、2026年4〜6月の621件から7〜9月は918件に増えました。パスワードのArgon2id化、reCAPTCHA、依存パッケージの更新など、Garoopが10月に実際にやった4つの対策を代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-small-company.jpg",
       "hashtags": [
         "サイバーセキュリティ",
         "中小企業",
@@ -210,7 +240,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-26T03:00:00.000Z",
       "description": "2026年10月21日、PHPに認証なしでプログラムを動かされる重大な脆弱性が見つかり、国内でも多くの組織がサービスを止めて更新しました。「すぐ更新できる体制」の大切さと、同じ週にGaroopが回していた更新を代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-php-update-speed.jpg",
       "hashtags": [
         "PHP",
         "脆弱性",
@@ -225,7 +255,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "description": "GMOインターネットグループの「お名前.com デスクトップクラウド」不正アクセスの公式発表をもとに、ログイン情報の置き場所と二要素認証の大切さを、Garoopの普段の守り方とあわせて代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-gmo-credentials.jpg",
       "hashtags": [
         "セキュリティ",
         "不正アクセス",
@@ -240,7 +270,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "description": "2026年、Garoopは契約しているツールを減らし、仕事をAIに寄せました。勧めている道具はCodex／Claude Code・GitHub・Vercel・NotebookLMの4つだけ。社内の仕事を手順書にしてAIに任せるやり方を、代表・山下大貴が紹介します。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fewer-tools-ai.jpg",
       "hashtags": [
         "生成AI",
         "ClaudeCode",
@@ -255,7 +285,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "description": "AIはすぐに人を追い抜く。だからこそ子どもに必要なのは、AIを使いこなす発想と、微動だにしない志です。小学生起業連載の最終回として、Garoop代表・山下大貴が考えをまとめます。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-mentality.jpg",
       "hashtags": [
         "小学生起業",
         "生成AI",
@@ -270,7 +300,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "description": "子どもの生成AIトレーニングスタジオ「Garoop Studio」の会社スタジオでは、小学生が社長になって会社の名前・売るもの・お客さんを決めます。その内容を代表・山下大貴が紹介します。小学生起業連載の第16回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-studio-company.jpg",
       "hashtags": [
         "小学生起業",
         "GaroopStudio",
@@ -285,7 +315,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "description": "Garoop 鍛校では、テストの点数ではなく「行動・継続・失敗・影響」の4つで子どもを評価します。失敗の回数まで数える理由を、代表・山下大貴が解説します。小学生起業連載の第15回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko-evaluation.jpg",
       "hashtags": [
         "小学生起業",
         "Garoop鍛校",
@@ -300,7 +330,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "description": "Garoop 鍛校のカリキュラム「4つの鍛錬」を紹介します。生成AI道場、商い鍛校、開発鍛校、メンタリティ鍛錬で、小学生が何をどう鍛えるのかを代表・山下大貴が解説します。小学生起業連載の第14回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko-four-trainings.jpg",
       "hashtags": [
         "小学生起業",
         "Garoop鍛校",
@@ -315,7 +345,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-10-06T00:00:00.000Z",
       "description": "長崎・福岡を拠点に、子どもたちが生成AIを武器に商いと人格を鍛える「Garoop 鍛校」。教えずに鍛える理由と、入門から事業化までの3つのフェーズを代表・山下大貴が紹介します。小学生起業連載の第13回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko.jpg",
       "hashtags": [
         "小学生起業",
         "Garoop鍛校",
@@ -330,7 +360,7 @@
       "sourceUrl": "https://note.com/garoop/n/n0c78aa91c2c4",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "description": "子どもの事業にシード資金を届ける「子ども投資ファンド」。大村市の競艇収益を活用する案から、子供若者未来ファンドの構想まで、Garoop代表・山下大貴が語ります。小学生起業連載の第12回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-future-fund.jpg",
       "hashtags": [
         "小学生起業",
         "子供投資ファンド",
@@ -345,7 +375,7 @@
       "sourceUrl": "https://note.com/garoop/n/n2e618ce13ba5",
       "publishedAt": "2026-09-29T00:00:00.000Z",
       "description": "「赤ちゃんでも起業、小学生でもIPO」。Garoopが掲げる未来ビジョンの意味と、自社株を持つことで子どもが得られる当事者意識について、代表・山下大貴が語ります。小学生起業連載の第11回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ipo-own-shares.jpg",
       "hashtags": [
         "小学生起業",
         "IPO",
@@ -360,7 +390,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-09-25T00:00:00.000Z",
       "description": "出資を受けて事業を大きくする「エクイティファイナンス」は、実は10歳でも理解できます。小学生向けにどう伝えるかを、Garoop代表・山下大貴が解説します。小学生起業連載の第10回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-equity-finance.jpg",
       "hashtags": [
         "小学生起業",
         "エクイティファイナンス",
@@ -375,7 +405,7 @@
       "sourceUrl": "https://note.com/garoop/n/n7be76cc4a46a",
       "publishedAt": "2026-09-22T00:00:00.000Z",
       "description": "小学生起業を阻む最大の壁は、子どもではなく親の教育観かもしれません。AI時代に偏差値より大切になる力について、Garoop代表・山下大貴が考えます。小学生起業連載の第9回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-parents-wall.jpg",
       "hashtags": [
         "小学生起業",
         "子育て",
@@ -390,7 +420,7 @@
       "sourceUrl": "https://note.com/garoop/n/n7be76cc4a46a",
       "publishedAt": "2026-09-18T00:00:00.000Z",
       "description": "欧米では未成年のSNSやAI利用に厳しい規制がある一方、日本はまだ柔軟で治安も良い。小学生起業に日本が向いている理由をGaroop代表・山下大貴が解説します。小学生起業連載の第8回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-japan-advantage.jpg",
       "hashtags": [
         "小学生起業",
         "子供起業",
@@ -405,7 +435,7 @@
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-09-15T00:00:00.000Z",
       "description": "Garoopの生成AIキッズスクールが、福岡市子ども習い事応援事業に採択されました。生成AIの習い事は初めてのようです。対象や意義を代表・山下大貴が紹介します。小学生起業連載の第7回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-fukuoka-lesson-support.jpg",
       "hashtags": [
         "小学生起業",
         "福岡市",
@@ -420,7 +450,7 @@
       "sourceUrl": "https://note.com/garoop/n/n1db5efba2c79",
       "publishedAt": "2026-09-11T00:00:00.000Z",
       "description": "Garoopが始めた生成AIのオンラインキッズスクール。スマホやiPadだけで、アニメ・音楽・漫才の創作を体験できます。始めた理由と内容を代表・山下大貴が紹介します。小学生起業連載の第6回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-kids-school.jpg",
       "hashtags": [
         "小学生起業",
         "生成AI",
@@ -435,7 +465,7 @@
       "sourceUrl": "https://note.com/garoop/n/nb9b1a6a4af26",
       "publishedAt": "2026-09-08T00:00:00.000Z",
       "description": "絵本、オリジナルソング、Tシャツ。小学生が生成AIを使って始められる小さなビジネスを、具体的な手順つきで紹介します。Garoop代表・山下大貴による小学生起業連載の第5回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-small-business-ideas.jpg",
       "hashtags": [
         "小学生起業",
         "生成AI",
@@ -450,7 +480,7 @@
       "sourceUrl": "https://note.com/garoop/n/nb9b1a6a4af26",
       "publishedAt": "2026-09-04T00:00:00.000Z",
       "description": "小学生が起業に使える生成AIを、ChatGPT・Suno AI・画像生成AIの3つに分けて紹介します。Garoop代表・山下大貴による小学生起業連載の第4回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-magic-tools.jpg",
       "hashtags": [
         "小学生起業",
         "生成AI",
@@ -465,7 +495,7 @@
       "sourceUrl": "https://note.com/garoop/n/n09ad9a556e0d",
       "publishedAt": "2026-09-01T00:00:00.000Z",
       "description": "Garoop代表・山下大貴が創業直後に受けた日本政策金融公庫の融資面談。実際に聞かれた質問と、準備で大事だと感じたことをまとめます。小学生起業連載の第3回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-first-loan-interview.jpg",
       "hashtags": [
         "小学生起業",
         "融資",
@@ -480,7 +510,7 @@
       "sourceUrl": "https://note.com/garoop/n/n2b2124a28af4",
       "publishedAt": "2026-08-28T00:00:00.000Z",
       "description": "株式会社Garoopを創業した目的は、子どもたちがエンタメのようにものづくりを体験できる社会をつくること。代表・山下大貴が創業当時の考えを振り返ります。小学生起業連載の第2回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-company-purpose.jpg",
       "hashtags": [
         "小学生起業",
         "ものづくり",
@@ -490,18 +520,80 @@
       ]
     },
     {
+      "slug": "garoop-skill-vs-luck-report",
+      "title": "「先月比+0.59点、改善しています」——その報告、誤差の中でした",
+      "sourceUrl": "https://zenn.dev/bloomblock_blog/articles/llm-nondeterminism",
+      "publishedAt": "2026-08-27T00:00:00.000Z",
+      "description": "今回は、自社で出しているレポートを自分たちで検算したら、いくつかの数字が「成果」ではなく「誤差」だったという話を書きます。あまり気持ちのいい発見ではありませんでしたが、直し方まで見えたので残しておきます。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-skill-vs-luck-report.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "生成AI",
+        "AIO",
+        "データ分析",
+        "スタートアップ",
+        "地方創生"
+      ]
+    },
+    {
       "slug": "kids-startup-why-age-10",
       "title": "小学生でも起業できる？ Garoopが「10歳からスタートアップ」を掲げる理由",
       "sourceUrl": "https://note.com/garoop_company",
       "publishedAt": "2026-08-25T00:00:00.000Z",
       "description": "長崎の株式会社Garoop代表・山下大貴が、小学生から生成AIを使って起業に挑戦することを推進する理由を、実体験をもとに解説します。小学生起業連載の第1回です。",
-      "imageUrl": "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-why-age-10.jpg",
       "hashtags": [
         "小学生起業",
         "10歳起業",
         "生成AI",
         "スタートアップ",
         "Garoop"
+      ]
+    },
+    {
+      "slug": "garoop-ops-automation-near-miss",
+      "title": "自動化して一番よかったのは、時間が浮いたことではなく「事故りかけた」ことでした",
+      "sourceUrl": "https://www.smrj.go.jp/research_case/questionnaire/fbrion0000002pjw-att/202603_AI_point.pdf",
+      "publishedAt": "2026-08-25T00:00:00.000Z",
+      "description": "今回は「社内オペレーションの自動化」について書きます。うまくいった話ではなく、危なかった話が中心です。中小企業基盤整備機構が2026年3月に公表した実態調査によると、中小企業のAI導入率は20.4％。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ops-automation-near-miss.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "生成AI",
+        "業務自動化",
+        "スタートアップ",
+        "長崎"
+      ]
+    },
+    {
+      "slug": "garoop-nagasaki-dejima",
+      "title": "人が減っていく県で、全国向けのサービスを作っています",
+      "sourceUrl": "https://news.yahoo.co.jp/articles/8a2587b16887a6fedeb589b89b3cdc1031e9a2f4",
+      "publishedAt": "2026-08-25T00:00:00.000Z",
+      "description": "今回は「なぜ本社を長崎に置いているのか」について書きます。長崎県の人口減少率は1.45％。全国で9番目に大きく、前年の1.39％（12番目）から悪化しました。転出が転入を上回る「社会減」は5,419人で全国6番目です。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-nagasaki-dejima.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "地方創生",
+        "長崎",
+        "生成AI",
+        "スタートアップ"
+      ]
+    },
+    {
+      "slug": "garoop-kpi-birth-rate",
+      "title": "KPIを出生率に置きました。理想からではなく、採算から。",
+      "sourceUrl": "https://garoop.jp/articles",
+      "publishedAt": "2026-08-01T00:00:00.000Z",
+      "description": "今回は「なぜ会社のKPIを出生率に置いたのか」について書きます。先に断っておくと、これは志の話ではありません。事業が20年後に存在しているかどうかの話です。",
+      "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kpi-birth-rate.jpg",
+      "hashtags": [
+        "Garoop公式ブログ",
+        "生成AI",
+        "子ども",
+        "起業",
+        "少子化",
+        "地方創生"
       ]
     },
     {

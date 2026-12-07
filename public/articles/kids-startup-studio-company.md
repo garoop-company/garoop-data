@@ -3,7 +3,7 @@ title: "Garoop Studioで会社をつくる：小学生のバーチャル社長�
 description: "子どもの生成AIトレーニングスタジオ「Garoop Studio」の会社スタジオでは、小学生が社長になって会社の名前・売るもの・お客さんを決めます。その内容を代表・山下大貴が紹介します。小学生起業連載の第16回です。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-16T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-studio-company.jpg"
 hashtags: "小学生起業,GaroopStudio,会社づくり,生成AI,起業体験"
 faq1Question: "Garoop Studioとは何ですか？"
 faq1Answer: "子どもの生成AIトレーニングスタジオです。好きなことをAIで作品にし、決める・試す・直す・発表するを繰り返して、AIの正しい使い方を鍛えます。"
@@ -32,6 +32,8 @@ Garoop Studioには、4つの入口があります。2026年5月、僕はXで「
 - **会社スタジオ**：自分の会社を考える
 - **AIツール図鑑**：どのAIで何ができるのかがわかる
 - **特性分析**：人とのかかわり方やがんばり方から、自分に近いキャラのタイプがわかる
+
+![Garoop Studio（子どもが作品を出す場所）](https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-studio-1200x630.png)
 
 ## 会社スタジオ：決めるのは社長のきみだ
 

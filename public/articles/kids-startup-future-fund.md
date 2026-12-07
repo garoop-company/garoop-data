@@ -3,7 +3,7 @@ title: "子ども投資ファンド構想：大村の競艇マネーから「子
 description: "子どもの事業にシード資金を届ける「子ども投資ファンド」。大村市の競艇収益を活用する案から、子供若者未来ファンドの構想まで、Garoop代表・山下大貴が語ります。小学生起業連載の第12回です。"
 sourceUrl: "https://note.com/garoop/n/n0c78aa91c2c4"
 publishedAt: "2026-10-02T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-future-fund.jpg"
 hashtags: "小学生起業,子供投資ファンド,地方創生,長崎,シード投資"
 faq1Question: "子ども投資ファンドとは何ですか？"
 faq1Answer: "子どもの事業アイデアや起業プロジェクトに、実際にリスクをとって投資するファンドの構想です。教育や奨学金とは違い、事業として挑戦できる環境をつくります。"
@@ -31,6 +31,8 @@ faq3Answer: "AIや最新技術を使いこなす子どもが、早くから資�
 大村市の競艇は、日本でも有数の収益を上げています。Xで「実は大村競艇の売上はジャパネットの次にでかい」と書いたこともあります。そしてその収益は、用途が限られ、社会貢献的な使い道が求められています。
 
 それなら、「子どもに投資する」こと自体を、社会貢献であり未来への投資と捉えてもいいのではないか。そう考えました。
+
+![Garoop 鍛校（子どもが鍛錬する学びの場）](https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png)
 
 ## 10歳でシード資金を得る未来
 

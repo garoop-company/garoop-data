@@ -3,7 +3,7 @@ title: "会社をつくった本当の目的は「子どもでもものづくり
 description: "株式会社Garoopを創業した目的は、子どもたちがエンタメのようにものづくりを体験できる社会をつくること。代表・山下大貴が創業当時の考えを振り返ります。小学生起業連載の第2回です。"
 sourceUrl: "https://note.com/garoop/n/n2b2124a28af4"
 publishedAt: "2026-08-28T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-company-purpose.jpg"
 hashtags: "小学生起業,ものづくり,創業,Garoop,子ども"
 faq1Question: "Garoopを創業した目的は何ですか？"
 faq1Answer: "子どもたちでもエンタメのようにものづくりができるサービスをつくることです。創業当時、目的の9割はこれだと書いていました。"
@@ -31,6 +31,8 @@ Garoopは2023年4月に長崎で設立しました。創業してすぐ、僕は
 ものづくりや会社の仕事は、なんだか難しいものだと思われています。でも実際は、スーツを着てかっこよく見えているだけで、思ったよりはそこまで大したことをやっていない。そういうことを、なんとなく言っていきたいと思っていました。
 
 そして、ものづくりは実際に体験してこそ価値があります。本を読んで知るのと、自分の手でつくって誰かに使ってもらうのとでは、得られるものがまったく違います。
+
+![机の上に広げた書類とペン](https://data.garoop.jp/garoop-asset/blog/stock/docs-1.webp)
 
 ## 「子どもがつくったものの方が面白い」説
 

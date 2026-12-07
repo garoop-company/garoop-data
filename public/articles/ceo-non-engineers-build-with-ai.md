@@ -3,7 +3,7 @@ title: "エンジニアがいない部門が、AIで業務アプリを2〜3か�
 description: "JR九州の運輸部門や営業部門が、Geminiを使って業務アプリやページを自分たちで作り、外に頼めば半年から1年かかる開発を2〜3か月で終えたと紹介されました。だれもがAIで作れる時代に、会社はどう育つか。株式会社Garoopの代表・山下大貴が書きます。"
 sourceUrl: "https://kn.itmedia.co.jp/kn/article/2611/13/2000003142/"
 publishedAt: "2026-11-13T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-non-engineers-build-with-ai.jpg"
 hashtags: "生成AI,内製化,Gemini,DX,経営"
 faq1Question: "JR九州は、AIで何を作ったのですか？"
 faq1Answer: "キーマンズネットの記事によると、運輸部門が車両のデータを分析して見える形にするアプリと、勤務シフトを自動で作るアプリを作りました。プログラムの9割以上をAIに書かせ、外部に頼めば半年から1年かかる開発を2〜3か月で終えたとしています。営業部門でも、ページのたたき台づくりや検索の対策を自分たちで進めています（キーマンズネット、2026年11月13日）。"
@@ -46,6 +46,8 @@ Garoopは、エンジニアだけでなく、いろんな人がAIでものを作
 > 「GeminiProでフォント等リニューアルしました」（2025年6月のXより）
 
 研修で、現場の方が自分の仕事に使えるものをAIで作った瞬間、表情がぱっと変わります。「自分にも作れる」と分かると、次々にアイデアが出てくる。その連鎖が、会社をいちばん強くすると感じています。
+
+![会議テーブルを囲む打ち合わせ](https://data.garoop.jp/garoop-asset/blog/stock/meeting-3.webp)
 
 ## Garoopが大事にしている3つのこと
 

@@ -3,7 +3,7 @@ title: "PHPの重大な脆弱性でたくさんのサイトが止まった週に
 description: "2026年10月21日、PHPに認証なしでプログラムを動かされる重大な脆弱性が見つかり、国内でも多くの組織がサービスを止めて更新しました。「すぐ更新できる体制」の大切さと、同じ週にGaroopが回していた更新を代表・山下大貴が紹介します。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T12:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-php-update-speed.jpg"
 hashtags: "PHP,脆弱性,セキュリティ,Go,Next.js"
 faq1Question: "2026年10月のPHPの脆弱性とは何ですか？"
 faq1Answer: "CVE-2026-109618とCVE-2026-109619の2件で、認証なしで外からプログラムを動かされるおそれがある重大な脆弱性です。PHP公式は修正版への即時更新を強くすすめ、完全な回避策はないとしています。"
@@ -48,6 +48,8 @@ Garoopのサービスは、バックエンドがGo、画面がNext.jsです。PH
 > 「phpがAI時代にメンテナンスされるとも思わないので入れ替えた方がよいかもね」（2026年9月のXより）
 
 言語の好き嫌いの話ではないです。AIがコードを書く時代は、**AIが書きやすくて、更新が速く回る道具**を選んだ方が、守りも攻めも強くなる、という話です。
+
+![データを表示したノートパソコン](https://data.garoop.jp/garoop-asset/blog/stock/laptop-1.webp)
 
 ## 同じ週に、僕たちも更新を回していた
 

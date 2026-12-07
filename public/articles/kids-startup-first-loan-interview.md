@@ -3,7 +3,7 @@ title: "初めての融資面談で聞かれたこと：日本政策金融公庫
 description: "Garoop代表・山下大貴が創業直後に受けた日本政策金融公庫の融資面談。実際に聞かれた質問と、準備で大事だと感じたことをまとめます。小学生起業連載の第3回です。"
 sourceUrl: "https://note.com/garoop/n/n09ad9a556e0d"
 publishedAt: "2026-09-01T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-first-loan-interview.jpg"
 hashtags: "小学生起業,融資,日本政策金融公庫,起業準備,Garoop"
 faq1Question: "日本政策金融公庫の融資面談では何を聞かれますか？"
 faq1Answer: "代表の経験では、外注費の内訳、会社をつくった目的、自己資金の額の理由、前年の売上と希望額の関係などを聞かれました。"
@@ -34,6 +34,8 @@ faq3Answer: "必要です。お金を借りる、集めるときに何を説明�
 - **希望額について**：確定申告書を見て、前年の売上以上の金額なので厳しいかもしれない、と言われました
 
 それでも「前向きにやります」と言っていただき、青色申告決算書などの追加書類の提出をお願いされました。商工会議所を紹介してもらったり、設備投資の話をしたりもしました。
+
+![机の上に広げた書類とペン](https://data.garoop.jp/garoop-asset/blog/stock/docs-1.webp)
 
 ## 面談を終えて感じた心構え
 

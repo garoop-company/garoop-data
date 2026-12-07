@@ -3,7 +3,7 @@ title: "小学生でも起業できる？ Garoopが「10歳からスタートア
 description: "長崎の株式会社Garoop代表・山下大貴が、小学生から生成AIを使って起業に挑戦することを推進する理由を、実体験をもとに解説します。小学生起業連載の第1回です。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-08-25T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-why-age-10.jpg"
 hashtags: "小学生起業,10歳起業,生成AI,スタートアップ,Garoop"
 faq1Question: "小学生でも本当に起業できますか？"
 faq1Answer: "株式会社という仕組みを使えば、ビジョンと野心があれば小学生でも事業を始められます。Garoopは保護者と一緒に、生成AIを使って小さく事業を始めることを推進しています。"
@@ -35,6 +35,8 @@ Garoopは「10歳からスタートアップ。たくさん挑戦して、たく
 株式会社という仕組みを活用すれば、ビジョンと野心があれば小学生でも事業を始められます。そして生成AIは、絵を描く、文章を書く、歌をつくる、プログラムを書くといった「作る」作業を、子どもでも扱えるところまで引き下げてくれました。
 
 一方で、生成AIの登場によって、指示を待って効率を競うような働き方はAIの得意分野になりつつあります。だからこそ、**AIに代わられる側ではなく、AIを使って価値をつくる側**に早くから立ってほしいと考えています。
+
+![Garoop 鍛校（子どもが鍛錬する学びの場）](https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png)
 
 ## 若い脳ほど、AIを使いこなしやすい
 

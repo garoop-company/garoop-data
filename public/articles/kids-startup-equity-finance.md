@@ -3,7 +3,7 @@ title: "エクイティファイナンスは10歳でも理解できる：子ど�
 description: "出資を受けて事業を大きくする「エクイティファイナンス」は、実は10歳でも理解できます。小学生向けにどう伝えるかを、Garoop代表・山下大貴が解説します。小学生起業連載の第10回です。"
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-09-25T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-equity-finance.jpg"
 hashtags: "小学生起業,エクイティファイナンス,出資,金融教育,株式会社"
 faq1Question: "エクイティファイナンスとは何ですか？"
 faq1Answer: "会社の株を渡すかわりにお金を出してもらい、事業を大きくする資金の集め方です。借りたお金と違い、返済ではなく会社の成長で応えます。"
@@ -31,6 +31,8 @@ faq3Answer: "お金を集めて使い、成果で応えるという事業の基�
 > きみがお店を始めたとします。もっとたくさん商品をつくりたいけど、お金が足りない。そこで「きみのお店を応援したい」という人にお金を出してもらう。そのかわりに、お店の一部をその人に持ってもらう。お店が大きくなったら、応援してくれた人もうれしい。
 
 この「お店の一部」が株で、お金を出してくれた人が株主です。
+
+![Garoop Baby](https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-baby-1200x630.png)
 
 ## 「借りる」と「出資を受ける」のちがい
 

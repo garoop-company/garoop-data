@@ -3,7 +3,7 @@ title: "「丁寧に」は「ゆっくり」ではない。日銀の審議委員
 description: "日本銀行の田村直樹審議委員が2026年11月26日、山梨県での懇談会で「丁寧に」行う見極めは「ゆっくり」を意味しないと話しました。金利のある時代に、小さな会社はどう決めて、どう動くか。株式会社Garoopの代表・山下大貴が書きます。"
 sourceUrl: "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm"
 publishedAt: "2026-11-26T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-careful-not-slow.jpg"
 hashtags: "経営,金利,日銀,生成AI,意思決定"
 faq1Question: "日銀の田村審議委員は、11月26日に何を話したのですか？"
 faq1Answer: "山梨県金融経済懇談会での挨拶で、政策金利を景気を温めも冷やしもしない中立的な水準へ早く持っていく必要があるという考えを示しました。見極めは「丁寧に」行う必要があるが、それは「ゆっくり」を意味しないとし、物価が上振れる兆しには利上げのペースを速めるなど俊敏に反応することが求められるとも述べています（日本銀行、2026年11月26日）。"
@@ -57,6 +57,8 @@ Garoopは、小さなチームで、AIを使って速く作ることを続けて
 > 「・Codex(ChatGPT plusを課金してる人多いから勧めてるなう。Claude Codeでも可) ・GitHub ・Vercel ・NotebookLM 使いこなせばけっこういろんなことやれます！！」（2026年4月のXより）
 
 AIで作る時間が短くなると、浮いた時間を「確かめる」ことに使えます。試作品を出して、触ってもらって、直す。これを何回も回せるのが、めちゃくちゃ大きいんです😎
+
+![机の上に広げた書類とペン](https://data.garoop.jp/garoop-asset/blog/stock/docs-1.webp)
 
 ## Garoopが大事にしている3つのこと
 

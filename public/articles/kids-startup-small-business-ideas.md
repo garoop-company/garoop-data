@@ -3,7 +3,7 @@ title: "1曲100円の作曲家社長：小学生が生成AIで始められる小
 description: "絵本、オリジナルソング、Tシャツ。小学生が生成AIを使って始められる小さなビジネスを、具体的な手順つきで紹介します。Garoop代表・山下大貴による小学生起業連載の第5回です。"
 sourceUrl: "https://note.com/garoop/n/nb9b1a6a4af26"
 publishedAt: "2026-09-08T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-small-business-ideas.jpg"
 hashtags: "小学生起業,生成AI,子どもビジネス,絵本,オリジナルソング"
 faq1Question: "小学生が生成AIで始められるビジネスにはどんなものがありますか？"
 faq1Answer: "AIで描いた絵本の販売、友だちや家族のためのオリジナルソングづくり、AIイラストを使ったTシャツやマグカップの販売などがあります。"
@@ -37,6 +37,8 @@ faq3Answer: "いきなりたくさん作らず、絵本一冊や歌一曲など�
 3. できた歌をデータで届ける
 
 「1曲100円」のようにお代をもらえたら、もう立派な作曲家社長です。
+
+![オフィスで話し合うビジネスパーソン](https://data.garoop.jp/garoop-asset/blog/stock/meeting-2.webp)
 
 ## アイデア3：自分デザインのTシャツやマグカップを売る
 

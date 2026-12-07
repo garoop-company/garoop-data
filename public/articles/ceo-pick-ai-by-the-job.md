@@ -3,7 +3,7 @@ title: "いちばん新しいAIを、いつも使うわけではない。Claude�
 description: "AnthropicがClaudeの最上位モデル「Claude Fable 5.2」を発表し、あわせてモデルの選び方も解説しました。まずは標準のモデルで試し、仕事の大きさに合わせて切り替える。AIを毎日の仕事に使う株式会社Garoopの代表・山下大貴が、道具の使い分けについて書きます。"
 sourceUrl: "https://www.itmedia.co.jp/aiplus/article/2611/10/2000003061/"
 publishedAt: "2026-11-11T09:00:00+09:00"
-imageUrl: "https://data.garoop.jp/garoop-asset/resized/1200x630/garoop-training-1200x630.png"
+imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-pick-ai-by-the-job.jpg"
 hashtags: "生成AI,Claude,AI活用,生産性,経営"
 faq1Question: "Claude Fable 5.2とは何ですか？"
 faq1Answer: "Anthropicが2026年11月9日（現地時間）に発表した、Claudeの最上位モデルです。出力の速さは前の版より最大30％速くなり、APIの料金は2割下がりました。Claudeの有料プランやAPI、主な大手クラウドで使えます（ITmedia NEWS、2026年11月10日）。"
@@ -49,6 +49,8 @@ Garoopは、AIを毎日の仕事の真ん中に置いている会社です。そ
 > 「ClaudeCodeサイコー」（2026年8月のXより）
 
 文章はこれ、声はこれ、プログラムはこれ。組み合わせると、小さなチームでもびっくりするくらい多くのことができます。モデルが新しくなるたびに、その組み合わせを少しずつ入れ替えてきました。
+
+![手帳とペンと日差し](https://data.garoop.jp/garoop-asset/blog/stock/coffee-2.webp)
 
 ## Garoopが決めている3つのこと
 
