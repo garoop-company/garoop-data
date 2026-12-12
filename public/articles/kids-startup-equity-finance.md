@@ -4,7 +4,7 @@ description: "出資を受けて事業を大きくする「エクイティファ
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-09-25T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-equity-finance.jpg?v=488c4ac4"
-hashtags: "小学生起業,エクイティファイナンス,出資,金融教育,株式会社"
+hashtags: "小学生起業,エクイティファイナンス,出資,金融教育,株式会社,長崎"
 faq1Question: "エクイティファイナンスとは何ですか？"
 faq1Answer: "会社の株を渡すかわりにお金を出してもらい、事業を大きくする資金の集め方です。借りたお金と違い、返済ではなく会社の成長で応えます。"
 faq2Question: "小学生にどう説明すればいいですか？"

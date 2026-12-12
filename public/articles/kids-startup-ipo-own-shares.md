@@ -4,7 +4,7 @@ description: "「赤ちゃんでも起業、小学生でもIPO」。Garoopが掲
 sourceUrl: "https://note.com/garoop/n/n2e618ce13ba5"
 publishedAt: "2026-09-29T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ipo-own-shares.jpg?v=7c0ff31d"
-hashtags: "小学生起業,IPO,自社株,NISA,起業教育"
+hashtags: "小学生起業,IPO,自社株,NISA,起業教育,長崎"
 faq1Question: "「小学生でもIPO」とはどういう意味ですか？"
 faq1Answer: "年齢に関係なく、事業を大きくして株式市場に上場することを目指せる社会をつくりたい、というGaroopのビジョンです。"
 faq2Question: "NISAと自社株の違いは何ですか？"

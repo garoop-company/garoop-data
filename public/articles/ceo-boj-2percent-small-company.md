@@ -4,7 +4,7 @@ description: "2026年10月30日、日銀は政策金利を1.25%で据え置き�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-30T18:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-boj-2percent-small-company.jpg?v=105cfcb5"
-hashtags: "金融,日銀,インフレ,経営,生成AI"
+hashtags: "金融,日銀,インフレ,経営,生成AI,長崎"
 faq1Question: "2026年10月30日の日銀の決定は何でしたか？"
 faq1Answer: "日銀は金融政策決定会合で、政策金利（無担保コール翌日物の誘導目標）を1.25%で据え置きました。あわせて、一時的な要因を除いた基調的な物価上昇率が、2%の物価目標と「おおむね整合的な水準」になっていると表明しました（日本経済新聞、2026年10月30日）。"
 faq2Question: "物価が上がる時代に、Garoopはどんな経営をしていますか？"

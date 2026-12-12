@@ -4,7 +4,7 @@ description: "2026年10月21日、PHPに認証なしでプログラムを動か�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T12:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-php-update-speed.jpg?v=2aa4e5c0"
-hashtags: "PHP,脆弱性,セキュリティ,Go,Next.js"
+hashtags: "PHP,脆弱性,セキュリティ,Go,Next.js,長崎,サイバーセキュリティ"
 faq1Question: "2026年10月のPHPの脆弱性とは何ですか？"
 faq1Answer: "CVE-2026-109618とCVE-2026-109619の2件で、認証なしで外からプログラムを動かされるおそれがある重大な脆弱性です。PHP公式は修正版への即時更新を強くすすめ、完全な回避策はないとしています。"
 faq2Question: "どのバージョンに更新すればよいですか？"

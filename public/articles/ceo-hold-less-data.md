@@ -4,7 +4,7 @@ description: "大手の家電量販店の通販サイトで、約700万件の個
 sourceUrl: "https://news.web.nhk/newsweb/na/nd-20261102de69780"
 publishedAt: "2026-11-03T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-hold-less-data.jpg?v=6b069364"
-hashtags: "セキュリティ,個人情報,サービス設計,エンジニア,経営"
+hashtags: "セキュリティ,個人情報,サービス設計,エンジニア,経営,長崎,生成AI,サイバーセキュリティ"
 faq1Question: "今回のニュースでは、どんな情報が漏えいしましたか？"
 faq1Answer: "2026年11月2日の発表では、通販サイトの会員管理の仕組みが不正アクセスを受け、会員の個人情報およそ700万件が漏えいしたとされています。氏名、住所、電話番号、メールアドレス、ログインID、暗号化されたパスワードなどが含まれます。クレジットカード情報は、そのサイトでは保持していなかったため対象外とされています（NHK、セキュリティ対策Lab、2026年11月2日）。"
 faq2Question: "Garoopはサービスを作るとき、何を決めていますか？"

@@ -4,7 +4,7 @@ description: "小学生が起業に使える生成AIを、ChatGPT・Suno AI・�
 sourceUrl: "https://note.com/garoop/n/nb9b1a6a4af26"
 publishedAt: "2026-09-04T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-magic-tools.jpg?v=a82caf92"
-hashtags: "小学生起業,生成AI,ChatGPT,Suno,画像生成AI"
+hashtags: "小学生起業,生成AI,ChatGPT,Suno,画像生成AI,長崎"
 faq1Question: "小学生の起業にはどの生成AIが使えますか？"
 faq1Answer: "お話づくりやキャッチコピーにはChatGPT、歌づくりにはSuno AI、イラストには画像生成AIが使えます。組み合わせることで、作品をひとりで形にできます。"
 faq2Question: "小学生が生成AIを使うときに気をつけることは？"

@@ -4,7 +4,7 @@ description: "Garoop 鍛校では、テストの点数ではなく「行動・�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-13T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-tanko-evaluation.jpg?v=f70e4db7"
-hashtags: "小学生起業,Garoop鍛校,評価制度,失敗,非認知能力"
+hashtags: "小学生起業,Garoop鍛校,評価制度,失敗,非認知能力,長崎"
 faq1Question: "Garoop 鍛校の評価制度はどんなものですか？"
 faq1Answer: "点数は出さず、行動（やったか）、継続（何日続いたか）、失敗（何回コケたか）、影響（誰かが動いたか）の4つで評価します。"
 faq2Question: "なぜ失敗の回数を評価するのですか？"

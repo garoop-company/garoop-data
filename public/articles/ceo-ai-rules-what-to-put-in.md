@@ -4,7 +4,7 @@ description: "大手メーカーで、利用を禁止していた外部の生成
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-31T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-ai-rules-what-to-put-in.jpg?v=5cc6f44c"
-hashtags: "生成AI,情報管理,セキュリティ,AI活用,経営"
+hashtags: "生成AI,情報管理,セキュリティ,AI活用,経営,長崎,サイバーセキュリティ"
 faq1Question: "どんなニュースがあったのですか？"
 faq1Answer: "2026年10月23日、大手メーカーのグループ会社が、人事システムの導入プロジェクトのメンバーが、利用を禁止していた外部の生成AIサービスに従業員や家族など約33万4千人分の個人情報をアップロードしたと公表しました。外部からの攻撃ではなく、社内ルールの違反によるものとされています。"
 faq2Question: "GaroopではAIの利用を禁止していますか？"

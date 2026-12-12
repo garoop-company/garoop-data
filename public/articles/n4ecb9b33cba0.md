@@ -4,7 +4,7 @@ description: "株式会社Garoopの山下大貴が、Claud Codeの話題とCodex
 sourceUrl: "https://note.com/garoop_company/n/n4ecb9b33cba0"
 publishedAt: "2026-03-29T13:29:38.000Z"
 imageUrl: "https://assets.st-note.com/production/uploads/images/263168678/rectangle_large_type_2_8034ecf3f779aec489cba73cfb4423b4.png?fit=bounds&quality=85&width=1280"
-hashtags: "Codex,Claud Code,AI,ChatGPT,コード生成,思考整理,文章作成"
+hashtags: "Codex,Claud Code,AI,ChatGPT,コード生成,思考整理,文章作成,長崎,生成AI"
 faq1Question: "Codexとは何ですか?"
 faq1Answer: "Codexは、ChatGPT Plusの機能で、コードを生成することができます。"
 faq2Question: "Codexを使うには、どのような準備が必要ですか?"

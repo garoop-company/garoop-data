@@ -4,7 +4,7 @@ description: "株式会社Garoopを創業した目的は、子どもたちがエ
 sourceUrl: "https://note.com/garoop/n/n2b2124a28af4"
 publishedAt: "2026-08-28T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-company-purpose.jpg?v=c4f70442"
-hashtags: "小学生起業,ものづくり,創業,Garoop,子ども"
+hashtags: "小学生起業,ものづくり,創業,Garoop,子ども,長崎"
 faq1Question: "Garoopを創業した目的は何ですか？"
 faq1Answer: "子どもたちでもエンタメのようにものづくりができるサービスをつくることです。創業当時、目的の9割はこれだと書いていました。"
 faq2Question: "なぜ子どもにものづくりを体験させたいのですか？"

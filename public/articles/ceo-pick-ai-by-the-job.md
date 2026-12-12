@@ -4,7 +4,7 @@ description: "AnthropicがClaudeの最上位モデル「Claude Fable 5.2」を�
 sourceUrl: "https://www.itmedia.co.jp/aiplus/article/2611/10/2000003061/"
 publishedAt: "2026-11-11T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-pick-ai-by-the-job.jpg?v=032fab51"
-hashtags: "生成AI,Claude,AI活用,生産性,経営"
+hashtags: "生成AI,Claude,AI活用,生産性,経営,長崎"
 faq1Question: "Claude Fable 5.2とは何ですか？"
 faq1Answer: "Anthropicが2026年11月9日（現地時間）に発表した、Claudeの最上位モデルです。出力の速さは前の版より最大30％速くなり、APIの料金は2割下がりました。Claudeの有料プランやAPI、主な大手クラウドで使えます（ITmedia NEWS、2026年11月10日）。"
 faq2Question: "新しいモデルが出たら、すぐに切り替えたほうがいいですか？"

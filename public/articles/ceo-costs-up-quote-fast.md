@@ -4,7 +4,7 @@ description: "日本銀行の調べで、2026年10月の国内企業物価指数
 sourceUrl: "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2610.pdf"
 publishedAt: "2026-11-12T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-costs-up-quote-fast.jpg?v=efde7860"
-hashtags: "企業物価,物価,見積もり,生成AI,経営"
+hashtags: "企業物価,物価,見積もり,生成AI,経営,長崎"
 faq1Question: "2026年10月の企業物価指数は、どれくらい上がりましたか？"
 faq1Answer: "日本銀行が2026年11月12日に公表した速報では、国内企業物価指数は前の月より0.7％、前の年より7.1％上がりました。輸入物価指数は円で見て前の年より24.8％、輸出物価指数は16.7％上がっています（日本銀行「企業物価指数（2026年10月速報）」）。"
 faq2Question: "企業物価が上がると、会社にはどんな影響がありますか？"

@@ -4,7 +4,7 @@ description: "Garoop代表・山下大貴が創業直後に受けた日本政策
 sourceUrl: "https://note.com/garoop/n/n09ad9a556e0d"
 publishedAt: "2026-09-01T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-first-loan-interview.jpg?v=23642ca4"
-hashtags: "小学生起業,融資,日本政策金融公庫,起業準備,Garoop"
+hashtags: "小学生起業,融資,日本政策金融公庫,起業準備,Garoop,長崎"
 faq1Question: "日本政策金融公庫の融資面談では何を聞かれますか？"
 faq1Answer: "代表の経験では、外注費の内訳、会社をつくった目的、自己資金の額の理由、前年の売上と希望額の関係などを聞かれました。"
 faq2Question: "融資面談で一番大事な準備は何ですか？"

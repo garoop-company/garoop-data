@@ -4,7 +4,7 @@ description: "2026年、Garoopは契約しているツールを減らし、仕�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fewer-tools-ai.jpg?v=57f9e898"
-hashtags: "生成AI,ClaudeCode,NotebookLM,業務効率化,スタートアップ"
+hashtags: "生成AI,ClaudeCode,NotebookLM,業務効率化,スタートアップ,長崎"
 faq1Question: "Garoopが勧めているAIの道具は何ですか？"
 faq1Answer: "Codex（またはClaude Code）、GitHub、Vercel、NotebookLMの4つです。AIにコードを書いてもらい、GitHubに保存し、Vercelで公開し、資料はNotebookLMでまとめます。"
 faq2Question: "ツールを減らして困りませんでしたか？"

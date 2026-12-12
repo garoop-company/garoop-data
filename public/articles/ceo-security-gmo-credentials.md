@@ -4,7 +4,7 @@ description: "GMOインターネットグループの「お名前.com デスク�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-26T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-gmo-credentials.jpg?v=8e092569"
-hashtags: "セキュリティ,不正アクセス,二要素認証,パスワード管理,エンジニア"
+hashtags: "セキュリティ,不正アクセス,二要素認証,パスワード管理,エンジニア,長崎,サイバーセキュリティ"
 faq1Question: "GMOの不正アクセスでは何が起きましたか？"
 faq1Answer: "GMOインターネットグループの第3報（2026年10月23日）によると、「お名前.com デスクトップクラウド」の一部サーバーに不正なプログラムが置かれ、全プランのサーバーが停止されました。影響の可能性があるサーバーは26,739件で、侵入経路は調査中です。"
 faq2Question: "利用者は何をすればよいですか？"

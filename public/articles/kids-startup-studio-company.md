@@ -4,7 +4,7 @@ description: "子どもの生成AIトレーニングスタジオ「Garoop Studio
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-16T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-studio-company.jpg?v=e1ed108d"
-hashtags: "小学生起業,GaroopStudio,会社づくり,生成AI,起業体験"
+hashtags: "小学生起業,GaroopStudio,会社づくり,生成AI,起業体験,長崎"
 faq1Question: "Garoop Studioとは何ですか？"
 faq1Answer: "子どもの生成AIトレーニングスタジオです。好きなことをAIで作品にし、決める・試す・直す・発表するを繰り返して、AIの正しい使い方を鍛えます。"
 faq2Question: "会社スタジオでは何ができますか？"

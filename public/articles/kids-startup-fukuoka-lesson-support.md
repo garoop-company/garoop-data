@@ -4,7 +4,7 @@ description: "Garoopの生成AIキッズスクールが、福岡市子ども習�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-09-15T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-fukuoka-lesson-support.jpg?v=f18a834e"
-hashtags: "小学生起業,福岡市,習い事,生成AI,AIキッズスクール"
+hashtags: "小学生起業,福岡市,習い事,生成AI,AIキッズスクール,長崎"
 faq1Question: "福岡市子ども習い事応援事業とは何ですか？"
 faq1Answer: "福岡市が、条件を満たす世帯の子どもの習い事費用をクーポンで支援する事業です。Garoop AIキッズスクールは2025年7月に対象として採択されました。"
 faq2Question: "誰が対象ですか？"

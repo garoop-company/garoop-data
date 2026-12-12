@@ -4,7 +4,7 @@ description: "日本銀行の田村直樹審議委員が2026年11月26日、山�
 sourceUrl: "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm"
 publishedAt: "2026-11-26T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-careful-not-slow.jpg?v=06cf7cfb"
-hashtags: "経営,金利,日銀,生成AI,意思決定"
+hashtags: "経営,金利,日銀,生成AI,意思決定,長崎"
 faq1Question: "日銀の田村審議委員は、11月26日に何を話したのですか？"
 faq1Answer: "山梨県金融経済懇談会での挨拶で、政策金利を景気を温めも冷やしもしない中立的な水準へ早く持っていく必要があるという考えを示しました。見極めは「丁寧に」行う必要があるが、それは「ゆっくり」を意味しないとし、物価が上振れる兆しには利上げのペースを速めるなど俊敏に反応することが求められるとも述べています（日本銀行、2026年11月26日）。"
 faq2Question: "金利が上がる時代に、会社は何から見直せばよいですか？"

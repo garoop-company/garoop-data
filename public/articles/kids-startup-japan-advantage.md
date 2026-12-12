@@ -4,7 +4,7 @@ description: "欧米では未成年のSNSやAI利用に厳しい規制がある�
 sourceUrl: "https://note.com/garoop/n/n7be76cc4a46a"
 publishedAt: "2026-09-18T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-japan-advantage.jpg?v=daa4c765"
-hashtags: "小学生起業,子供起業,生成AI,日本の強み,スタートアップ教育"
+hashtags: "小学生起業,子供起業,生成AI,日本の強み,スタートアップ教育,長崎"
 faq1Question: "なぜ日本は小学生起業に向いているのですか？"
 faq1Answer: "欧米に比べて、子どものオンライン活動やAI利用に関する規制がまだ柔軟であり、さらに治安が良く子どもが安心して集まれる環境があるからです。"
 faq2Question: "欧米では子どもの起業が難しいのですか？"

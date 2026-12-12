@@ -4,7 +4,7 @@ description: "今回は、ガルちゃんを主人公にした小説サイト「
 sourceUrl: "https://current.ndl.go.jp/car/286837"
 publishedAt: "2026-11-26T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ai-novel-102-to-19.jpg?v=2a363efb"
-hashtags: "Garoop公式ブログ,生成AI,AI小説,ガルちゃん,子どもとAI"
+hashtags: "Garoop公式ブログ,生成AI,AI小説,ガルちゃん,子どもとAI,長崎"
 ---
 こんにちは。株式会社Garoop（ガループ）です。
 私たちは長崎と東京を拠点に、**「10歳からスタートアップ」** をテーマにした生成AIサービスの開発と、子どもの起業実践を支える事業をしています。

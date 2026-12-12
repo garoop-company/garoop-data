@@ -4,7 +4,7 @@ description: "長崎の株式会社Garoop代表・山下大貴が、小学生か
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-08-25T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-why-age-10.jpg?v=8faaca07"
-hashtags: "小学生起業,10歳起業,生成AI,スタートアップ,Garoop"
+hashtags: "小学生起業,10歳起業,生成AI,スタートアップ,Garoop,長崎"
 faq1Question: "小学生でも本当に起業できますか？"
 faq1Answer: "株式会社という仕組みを使えば、ビジョンと野心があれば小学生でも事業を始められます。Garoopは保護者と一緒に、生成AIを使って小さく事業を始めることを推進しています。"
 faq2Question: "なぜ10歳から起業を始めるのがよいのですか？"

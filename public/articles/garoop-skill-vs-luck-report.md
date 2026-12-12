@@ -4,7 +4,7 @@ description: "今回は、自社で出しているレポートを自分たちで
 sourceUrl: "https://zenn.dev/bloomblock_blog/articles/llm-nondeterminism"
 publishedAt: "2026-08-27T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-skill-vs-luck-report.jpg?v=346b541b"
-hashtags: "Garoop公式ブログ,生成AI,AIO,データ分析,スタートアップ,地方創生"
+hashtags: "Garoop公式ブログ,生成AI,AIO,データ分析,スタートアップ,地方創生,長崎"
 ---
 こんにちは。株式会社Garoop（ガループ）です。
 私たちは長崎と東京を拠点に、**「10歳からスタートアップ」** をテーマにした生成AIサービスの開発と、子どもの起業実践を支える事業をしています。

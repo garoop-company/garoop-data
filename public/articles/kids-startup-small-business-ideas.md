@@ -4,7 +4,7 @@ description: "絵本、オリジナルソング、Tシャツ。小学生が生�
 sourceUrl: "https://note.com/garoop/n/nb9b1a6a4af26"
 publishedAt: "2026-09-08T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-small-business-ideas.jpg?v=9f8ab8fb"
-hashtags: "小学生起業,生成AI,子どもビジネス,絵本,オリジナルソング"
+hashtags: "小学生起業,生成AI,子どもビジネス,絵本,オリジナルソング,長崎"
 faq1Question: "小学生が生成AIで始められるビジネスにはどんなものがありますか？"
 faq1Answer: "AIで描いた絵本の販売、友だちや家族のためのオリジナルソングづくり、AIイラストを使ったTシャツやマグカップの販売などがあります。"
 faq2Question: "作ったものはどこで売れますか？"

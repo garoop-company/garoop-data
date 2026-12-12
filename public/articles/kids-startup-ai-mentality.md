@@ -4,7 +4,7 @@ description: "AIはすぐに人を追い抜く。だからこそ子どもに必�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-10-20T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/kids-startup-ai-mentality.jpg?v=c2922449"
-hashtags: "小学生起業,生成AI,メンタリティ,AI時代,10歳起業"
+hashtags: "小学生起業,生成AI,メンタリティ,AI時代,10歳起業,長崎"
 faq1Question: "AI時代の子どもに一番必要な力は何ですか？"
 faq1Answer: "モチベーションと気合い、そしてぶれない志です。生成AIを使うことで発達の速度は上がりますが、それを続ける心が一番大事だと考えています。"
 faq2Question: "「AIを下に見るな」とはどういう意味ですか？"

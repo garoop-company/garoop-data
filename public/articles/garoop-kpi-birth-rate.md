@@ -4,7 +4,7 @@ description: "今回は「なぜ会社のKPIを出生率に置いたのか」に
 sourceUrl: "https://garoop.jp/articles"
 publishedAt: "2026-08-01T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kpi-birth-rate.jpg?v=0f1fc8f9"
-hashtags: "Garoop公式ブログ,生成AI,子ども,起業,少子化,地方創生"
+hashtags: "Garoop公式ブログ,生成AI,子ども,起業,少子化,地方創生,長崎"
 ---
 こんにちは。株式会社Garoop（ガループ）です。
 私たちは長崎と東京を拠点に、**「10歳からスタートアップ」** をテーマにした生成AIサービスの開発と、子どもの起業実践を支える事業をしています。

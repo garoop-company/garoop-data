@@ -4,7 +4,7 @@ description: "AnthropicのClaudeが、生成した文章に目に見えない電
 sourceUrl: "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content"
 publishedAt: "2026-11-04T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-say-made-with-ai.jpg?v=eba3d830"
-hashtags: "生成AI,AI透明性,Claude,経営,エンジニア"
+hashtags: "生成AI,AI透明性,Claude,経営,エンジニア,長崎"
 faq1Question: "Claudeの「見えない印」とは何ですか？"
 faq1Answer: "対応するClaudeのモデルが書いた文章に入る、目に見えない電子透かしです。文章の意味や読みやすさは変わりません。画像などのファイルには、作られた経緯を示す「コンテンツクレデンシャル」という情報が付きます。EUのAI法の透明性に関する行動規範に合わせた取り組みです（Anthropicのヘルプページより）。"
 faq2Question: "印があれば、AIが書いたと確実に分かりますか？"

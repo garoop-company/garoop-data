@@ -4,7 +4,7 @@ description: "Garoopの技術スタックを紹介します。バックエンド
 sourceUrl: "https://note.com/garoop_company/n/n2eefb68d4c0a"
 publishedAt: "2026-02-14T09:24:45.000Z"
 imageUrl: "https://assets.st-note.com/production/uploads/images/251692190/rectangle_large_type_2_096b80ca8b8d36dda95be5788944938a.png?fit=bounds&quality=85&width=1280"
-hashtags: "Garoop,技術スタック,バックエンド,インフラ,GraphQL"
+hashtags: "Garoop,技術スタック,バックエンド,インフラ,GraphQL,長崎"
 faq1Question: "Garoopの技術スタックの目的は何ですか？"
 faq1Answer: "Garoopの技術スタックの目的は、子ども向けプラットフォームのバックエンドAPIを提供することです。"
 faq2Question: "Garoopの技術スタックはどのような技術を使用していますか？"

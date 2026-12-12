@@ -4,7 +4,7 @@ description: "今回は、子どもの鍛錬で私たちが大事にしている
 sourceUrl: "https://www.nber.org/papers/w17023"
 publishedAt: "2026-11-27T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kids-training-true-skill.jpg?v=32f916ea"
-hashtags: "Garoop公式ブログ,子どもの教育,生成AI,起業,10歳からスタートアップ"
+hashtags: "Garoop公式ブログ,子どもの教育,生成AI,起業,10歳からスタートアップ,長崎"
 ---
 こんにちは。株式会社Garoop（ガループ）です。
 私たちは長崎と東京を拠点に、**「10歳からスタートアップ」** をテーマにした生成AIサービスの開発と、子どもの起業実践を支える事業をしています。

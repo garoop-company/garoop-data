@@ -4,7 +4,7 @@ description: "日本経済新聞の集計では、9月以降の約1カ月で延�
 sourceUrl: "https://note.com/garoop_company"
 publishedAt: "2026-11-02T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-defense-with-ai.jpg?v=02938e9a"
-hashtags: "セキュリティ,生成AI,サイバー攻撃,エンジニア,経営"
+hashtags: "セキュリティ,生成AI,サイバー攻撃,エンジニア,経営,長崎,サイバーセキュリティ"
 faq1Question: "いま、情報漏洩はどれくらい起きていますか？"
 faq1Answer: "日本経済新聞が2026年9月1日から10月6日に10万人以上の個人情報の漏洩が明らかになった事案を集計したところ、延べ3億人超の漏洩が公表されていました。人工知能（AI）の関与が疑われる事例もあったと報じられています（日本経済新聞、2026年10月9日）。"
 faq2Question: "Garoopは守りにAIをどう使っていますか？"

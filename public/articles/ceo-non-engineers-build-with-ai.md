@@ -4,7 +4,7 @@ description: "JR九州の運輸部門や営業部門が、Geminiを使って業�
 sourceUrl: "https://kn.itmedia.co.jp/kn/article/2611/13/2000003142/"
 publishedAt: "2026-11-13T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-non-engineers-build-with-ai.jpg?v=e59cad00"
-hashtags: "生成AI,内製化,Gemini,DX,経営"
+hashtags: "生成AI,内製化,Gemini,DX,経営,長崎"
 faq1Question: "JR九州は、AIで何を作ったのですか？"
 faq1Answer: "キーマンズネットの記事によると、運輸部門が車両のデータを分析して見える形にするアプリと、勤務シフトを自動で作るアプリを作りました。プログラムの9割以上をAIに書かせ、外部に頼めば半年から1年かかる開発を2〜3か月で終えたとしています。営業部門でも、ページのたたき台づくりや検索の対策を自分たちで進めています（キーマンズネット、2026年11月13日）。"
 faq2Question: "エンジニアでなくても、AIで業務アプリは作れますか？"
