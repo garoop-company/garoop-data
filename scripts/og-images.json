@@ -1,0 +1,57 @@
+{
+  "out": "../public/og",
+  "name": "Garoop Data",
+  "bg": "#d9efff",
+  "accent": "#146f9e",
+  "images": [
+    {
+      "slug": "home",
+      "title": "公開データを探す",
+      "sub": "Garoopの公開データを一覧から探して、\n中身やファイルのURLを確認できます。",
+      "url": "data.garoop.jp"
+    }
+  ],
+  "bannerOut": "../public/img/generative_ai",
+  "banners": [
+    {
+      "slug": "aitraining",
+      "name": "Garoop AI Training",
+      "title": "生成AI研修",
+      "sub": "業務に使える生成AIの活用法を、\n手を動かしながら学べます。",
+      "bg": "#d9f2ff",
+      "accent": "#116c9a"
+    },
+    {
+      "slug": "aiservice",
+      "name": "Garoop AI Service",
+      "title": "AIサービス開発",
+      "sub": "対話や音声生成の技術を組み合わせ、\n業務に合わせたサービスを開発します。",
+      "bg": "#e7e2ff",
+      "accent": "#5e43ae"
+    },
+    {
+      "slug": "aivoice",
+      "name": "Garoop AI Voice",
+      "title": "声で届ける案内",
+      "sub": "入力した文章をその場で音声に。\nお客様への案内や接客に活用できます。",
+      "bg": "#ffdeec",
+      "accent": "#b53665"
+    },
+    {
+      "slug": "aivideo",
+      "name": "Garoop AI Video & Image",
+      "title": "動画と画像の制作",
+      "sub": "商品やサービスの魅力を伝える\n動画アバターや広告用の画像を制作します。",
+      "bg": "#ffe6bc",
+      "accent": "#ac4e11"
+    },
+    {
+      "slug": "chatbot",
+      "name": "Garoop AI Chatbot & WorkFlow",
+      "title": "問い合わせ対応",
+      "sub": "よくある質問への回答やメールの送信を\n自動化して、窓口の負担を減らします。",
+      "bg": "#d2f4eb",
+      "accent": "#0e7166"
+    }
+  ]
+}

@@ -56,3 +56,12 @@ export GROQ_MODEL='openai/gpt-oss-20b'
 export GROQ_MODEL_CANDIDATES='openai/gpt-oss-20b,openai/gpt-oss-120b,qwen/qwen3.8-27b'
 ./scripts/codex/run-daily-plan.sh 2026-02-20
 ```
+
+## Garoop の共有画像とサービス紹介画像
+
+原稿は各サイトの `scripts/og-images.json`、共通の組版はこのリポジトリの `scripts/make-og-images.mjs`。macOS のヒラギノと Avenir Next、`npm ci` で入る sharp を使う。右側は `public/garuchan_stand.webp`。生成したファイルを各サイトに置くので、公開時のビルドで他のリポジトリは不要。
+
+- Garoop Data の OG と法人サービスの紹介画像は `node scripts/make-og-images.mjs` で書き出す。
+- 各サイトでは従来どおり `python3 -I scripts/make-og-images.py` を使える。garoop-data を同じ階層に置くか、`GAROOP_DATA` にその public ディレクトリの絶対パスを指定する。
+- 事前確認には `node scripts/make-og-images.mjs ../garoop_land/scripts/og-images.json /tmp/land-preview` のように出力先を渡す。見出しは1行、説明は改行で最大3行。入りきらない原稿はエラーにする。
+- 6サービスのホーム画像を更新したら、ここで `node scripts/make-og-images.mjs --banners` を実行する。同じ階層の kids_web、garoop_school、garoop_land、garoop_novel、garoop_baby、garoop-pay の `public/og/home.png` から、既存の公開パスに 1200×630 と 1024×500 の PNG・WebP を書き出す。
