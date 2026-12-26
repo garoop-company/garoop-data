@@ -1,7 +1,7 @@
 ---
 title: "PHPの重大な脆弱性でたくさんのサイトが止まった週に、GaroopがGoとNext.jsでやっていたこと"
 description: "2026年10月21日、PHPに認証なしでプログラムを動かされる重大な脆弱性が見つかり、国内でも多くの組織がサービスを止めて更新しました。「すぐ更新できる体制」の大切さと、同じ週にGaroopが回していた更新を代表・山下大貴が紹介します。"
-sourceUrl: "https://note.com/garoop_company"
+sourceUrl: "https://note.com/garoop_company/n/nb2fc78182748"
 publishedAt: "2026-10-26T12:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-php-update-speed.jpg?v=2aa4e5c0"
 hashtags: "PHP,脆弱性,セキュリティ,Go,Next.js,長崎,サイバーセキュリティ"

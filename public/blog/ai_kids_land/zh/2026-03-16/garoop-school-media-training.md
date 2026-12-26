@@ -1,7 +1,7 @@
 ---
 title: "为什么发信锻校会同时使用 SNS 和 GaroopTV"
 description: "在 Garoop 探校，发信不是附加项，而是训练的一部分，因此除了 SNS 也会使用 GaroopTV。"
-sourceUrl: "https://www.ai-garoop-school.com/"
+sourceUrl: "https://school.garoop.jp/"
 publishedAt: "2026-03-16T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop探校,发信锻校,GaroopTV,SNS"

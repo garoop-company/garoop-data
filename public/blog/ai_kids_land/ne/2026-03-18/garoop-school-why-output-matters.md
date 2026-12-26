@@ -1,7 +1,7 @@
 ---
 title: "Garoop School ले किन 'हरेक हप्ता एक आउटपुट' लाई महत्व दिन्छ"
 description: "Garoop School ले किन इनपुट मात्र होइन, हरेक हप्ताको आउटपुटलाई सिकाइको केन्द्रमा राख्छ भन्ने कुरा यहाँ संक्षेपमा राखिएको छ।"
-sourceUrl: "https://www.ai-garoop-school.com/school"
+sourceUrl: "https://school.garoop.jp/school"
 publishedAt: "2026-03-18T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop School,Generative AI,Output,बाल शिक्षा"

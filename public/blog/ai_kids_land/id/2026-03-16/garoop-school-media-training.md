@@ -1,7 +1,7 @@
 ---
 title: "Mengapa Media Training Memakai SNS Dan GaroopTV"
 description: "Di Garoop School, publikasi adalah bagian dari latihan. Karena itu media training memakai SNS sekaligus GaroopTV."
-sourceUrl: "https://www.ai-garoop-school.com/"
+sourceUrl: "https://school.garoop.jp/"
 publishedAt: "2026-03-16T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop School,Media Training,GaroopTV,SNS"

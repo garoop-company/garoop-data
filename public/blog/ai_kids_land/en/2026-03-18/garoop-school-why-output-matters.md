@@ -1,7 +1,7 @@
 ---
 title: "Why Garoop School Prioritizes One Output Every Week"
 description: "A short explanation of why Garoop School puts weekly output at the center of learning instead of stopping at input."
-sourceUrl: "https://www.ai-garoop-school.com/school"
+sourceUrl: "https://school.garoop.jp/school"
 publishedAt: "2026-03-18T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop School,Generative AI,Output,Kids Education"

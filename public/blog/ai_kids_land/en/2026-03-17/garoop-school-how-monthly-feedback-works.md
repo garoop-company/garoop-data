@@ -1,7 +1,7 @@
 ---
 title: "How The Monthly Feedback Cycle Works At Garoop School"
 description: "A summary of what the monthly Google Meet or in-person feedback session does inside the Garoop School learning flow."
-sourceUrl: "https://www.ai-garoop-school.com/events"
+sourceUrl: "https://school.garoop.jp/events"
 publishedAt: "2026-03-17T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/garuchan.png"
 hashtags: "Garoop School,Google Meet,Feedback,Learning Design"

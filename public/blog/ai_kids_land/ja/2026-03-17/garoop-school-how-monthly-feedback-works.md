@@ -1,7 +1,7 @@
 ---
 title: "Garoop探校の月1フィードバックは何をするのか"
 description: "動画と課題を軸に進めるGaroop探校で、月1回のGoogle Meetや対面フィードバックがどんな役割を持つのかをまとめました。"
-sourceUrl: "https://www.ai-garoop-school.com/events"
+sourceUrl: "https://school.garoop.jp/events"
 publishedAt: "2026-03-17T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/garuchan.png"
 hashtags: "Garoop探校,Google Meet,フィードバック,学習設計"

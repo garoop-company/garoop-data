@@ -12,7 +12,7 @@
     {
       "slug": "garoop-kids-training-true-skill",
       "title": "「たまたま」を言い訳にしない。子どもの鍛錬に、私たちが「真の実力」という考え方を持ち込んだ理由",
-      "sourceUrl": "https://www.nber.org/papers/w17023",
+      "sourceUrl": "https://note.com/garoop_company/n/n0f6865c9ff0c",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "description": "今回は、子どもの鍛錬で私たちが大事にしている「真の実力」という考え方について書きます。1回の勝ち負けには、運が混ざります。でも、回数を重ねると運はならされて、実力の差が数字に出てきます。これを大きなデータで確かめた研究があります。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kids-training-true-skill.jpg?v=32f916ea",
@@ -156,7 +156,7 @@
     {
       "slug": "ceo-hold-less-data",
       "title": "預からない情報は、漏れない。約700万件の漏えいのニュースから考える、Garoopのサービスづくりの決まりごと",
-      "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261102de69780",
+      "sourceUrl": "https://note.com/garoop_company/n/n1869b6547462",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "description": "大手の家電量販店の通販サイトで、約700万件の個人情報の漏えいが発表されました。カード情報は、そのサイトでは持っていなかったため含まれていないとされています。「持たない情報は漏れない」という考え方を、AIでサービスを作る株式会社Garoopの代表・山下大貴が書きます。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-hold-less-data.jpg?v=6b069364",
@@ -174,7 +174,7 @@
     {
       "slug": "ceo-defense-with-ai",
       "title": "攻撃にAIが使われる時代は、守りもAIで速く回す。小さな会社のGaroopがやっている3つのこと",
-      "sourceUrl": "https://note.com/garoop_company",
+      "sourceUrl": "https://note.com/garoop_company/n/n1c62176e11a0",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "description": "日本経済新聞の集計では、9月以降の約1カ月で延べ3億人超の個人情報の漏洩が公表され、攻撃へのAIの関与が疑われる事例もありました。攻撃が速くなるなら、守りも速くする。AIを毎日の仕事に使うGaroopが守りでやっていることを、代表・山下大貴が紹介します。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-defense-with-ai.jpg?v=02938e9a",
@@ -258,7 +258,7 @@
     {
       "slug": "ceo-security-php-update-speed",
       "title": "PHPの重大な脆弱性でたくさんのサイトが止まった週に、GaroopがGoとNext.jsでやっていたこと",
-      "sourceUrl": "https://note.com/garoop_company",
+      "sourceUrl": "https://note.com/garoop_company/n/nb2fc78182748",
       "publishedAt": "2026-10-26T03:00:00.000Z",
       "description": "2026年10月21日、PHPに認証なしでプログラムを動かされる重大な脆弱性が見つかり、国内でも多くの組織がサービスを止めて更新しました。「すぐ更新できる体制」の大切さと、同じ週にGaroopが回していた更新を代表・山下大貴が紹介します。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-php-update-speed.jpg?v=2aa4e5c0",
@@ -275,7 +275,7 @@
     {
       "slug": "ceo-security-gmo-credentials",
       "title": "サーバーに「鍵」を置かない：GMOの不正アクセスのお知らせを読んで、代表が大事だと思ったこと",
-      "sourceUrl": "https://note.com/garoop_company",
+      "sourceUrl": "https://note.com/garoop_company/n/n4e04c5b46f5c",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "description": "GMOインターネットグループの「お名前.com デスクトップクラウド」不正アクセスの公式発表をもとに、ログイン情報の置き場所と二要素認証の大切さを、Garoopの普段の守り方とあわせて代表・山下大貴が紹介します。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-gmo-credentials.jpg?v=8e092569",
@@ -292,7 +292,7 @@
     {
       "slug": "ceo-fewer-tools-ai",
       "title": "道具を減らしてAIに寄せたら、会社が速くなった：2026年の代表の仕事道具",
-      "sourceUrl": "https://note.com/garoop_company",
+      "sourceUrl": "https://note.com/garoop_company/n/na04ff4d18b26",
       "publishedAt": "2026-10-26T00:00:00.000Z",
       "description": "2026年、Garoopは契約しているツールを減らし、仕事をAIに寄せました。勧めている道具はCodex／Claude Code・GitHub・Vercel・NotebookLMの4つだけ。社内の仕事を手順書にしてAIに任せるやり方を、代表・山下大貴が紹介します。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-fewer-tools-ai.jpg?v=57f9e898",
@@ -564,7 +564,7 @@
     {
       "slug": "garoop-skill-vs-luck-report",
       "title": "「先月比+0.59点、改善しています」——その報告、誤差の中でした",
-      "sourceUrl": "https://zenn.dev/bloomblock_blog/articles/llm-nondeterminism",
+      "sourceUrl": "https://note.com/garoop_company/n/n0ac0afaef542",
       "publishedAt": "2026-08-27T00:00:00.000Z",
       "description": "今回は、自社で出しているレポートを自分たちで検算したら、いくつかの数字が「成果」ではなく「誤差」だったという話を書きます。あまり気持ちのいい発見ではありませんでしたが、直し方まで見えたので残しておきます。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-skill-vs-luck-report.jpg?v=346b541b",
@@ -597,7 +597,7 @@
     {
       "slug": "garoop-ops-automation-near-miss",
       "title": "自動化して一番よかったのは、時間が浮いたことではなく「事故りかけた」ことでした",
-      "sourceUrl": "https://www.smrj.go.jp/research_case/questionnaire/fbrion0000002pjw-att/202603_AI_point.pdf",
+      "sourceUrl": "https://note.com/garoop_company/n/n38a31c9bda2a",
       "publishedAt": "2026-08-25T00:00:00.000Z",
       "description": "今回は「社内オペレーションの自動化」について書きます。うまくいった話ではなく、危なかった話が中心です。中小企業基盤整備機構が2026年3月に公表した実態調査によると、中小企業のAI導入率は20.4％。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ops-automation-near-miss.jpg?v=6eb167b4",
@@ -612,7 +612,7 @@
     {
       "slug": "garoop-nagasaki-dejima",
       "title": "人が減っていく県で、全国向けのサービスを作っています",
-      "sourceUrl": "https://news.yahoo.co.jp/articles/8a2587b16887a6fedeb589b89b3cdc1031e9a2f4",
+      "sourceUrl": "https://note.com/garoop_company/n/nc2ffb58a807a",
       "publishedAt": "2026-08-25T00:00:00.000Z",
       "description": "今回は「なぜ本社を長崎に置いているのか」について書きます。長崎県の人口減少率は1.45％。全国で9番目に大きく、前年の1.39％（12番目）から悪化しました。転出が転入を上回る「社会減」は5,419人で全国6番目です。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-nagasaki-dejima.jpg?v=86be170f",
@@ -627,7 +627,7 @@
     {
       "slug": "garoop-kpi-birth-rate",
       "title": "KPIを出生率に置きました。理想からではなく、採算から。",
-      "sourceUrl": "https://garoop.jp/articles",
+      "sourceUrl": "https://note.com/garoop_company/n/nfe43dffa535b",
       "publishedAt": "2026-08-01T00:00:00.000Z",
       "description": "今回は「なぜ会社のKPIを出生率に置いたのか」について書きます。先に断っておくと、これは志の話ではありません。事業が20年後に存在しているかどうかの話です。",
       "imageUrl": "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-kpi-birth-rate.jpg?v=0f1fc8f9",

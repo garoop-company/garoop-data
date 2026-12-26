@@ -1,7 +1,7 @@
 ---
 title: "預からない情報は、漏れない。約700万件の漏えいのニュースから考える、Garoopのサービスづくりの決まりごと"
 description: "大手の家電量販店の通販サイトで、約700万件の個人情報の漏えいが発表されました。カード情報は、そのサイトでは持っていなかったため含まれていないとされています。「持たない情報は漏れない」という考え方を、AIでサービスを作る株式会社Garoopの代表・山下大貴が書きます。"
-sourceUrl: "https://news.web.nhk/newsweb/na/nd-20261102de69780"
+sourceUrl: "https://note.com/garoop_company/n/n1869b6547462"
 publishedAt: "2026-11-03T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-hold-less-data.jpg?v=6b069364"
 hashtags: "セキュリティ,個人情報,サービス設計,エンジニア,経営,長崎,生成AI,サイバーセキュリティ"

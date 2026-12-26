@@ -1,7 +1,7 @@
 ---
 title: "Bagaimana Umpan Balik Bulanan Bekerja Di Garoop School"
 description: "Ringkasan tentang peran sesi umpan balik bulanan lewat Google Meet atau tatap muka dalam alur belajar Garoop School."
-sourceUrl: "https://www.ai-garoop-school.com/events"
+sourceUrl: "https://school.garoop.jp/events"
 publishedAt: "2026-03-17T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/garuchan.png"
 hashtags: "Garoop School,Google Meet,Umpan Balik,Desain Belajar"

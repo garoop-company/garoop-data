@@ -1,7 +1,7 @@
 ---
 title: "Come funziona il feedback mensile di Garoop"
 description: "Una sintesi del ruolo del feedback mensile via Google Meet o in presenza nel percorso di Garoop."
-sourceUrl: "https://www.ai-garoop-school.com/events"
+sourceUrl: "https://school.garoop.jp/events"
 publishedAt: "2026-03-17T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/garuchan.png"
 hashtags: "Garoop,Google Meet,Feedback,Apprendimento"

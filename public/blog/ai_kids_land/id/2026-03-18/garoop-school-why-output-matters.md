@@ -1,7 +1,7 @@
 ---
 title: "Mengapa Garoop School Menekankan Satu Output Setiap Minggu"
 description: "Ringkasan alasan Garoop School menempatkan output mingguan sebagai pusat pembelajaran, bukan hanya berhenti pada input."
-sourceUrl: "https://www.ai-garoop-school.com/school"
+sourceUrl: "https://school.garoop.jp/school"
 publishedAt: "2026-03-18T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop School,AI Generatif,Output,Pendidikan Anak"

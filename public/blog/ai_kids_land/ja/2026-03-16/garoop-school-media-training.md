@@ -1,7 +1,7 @@
 ---
 title: "発信鍛校でSNSとGaroopTVを使う意味"
 description: "Garoop探校の発信鍛校では、SNSだけでなくGaroopTVも含めて、作ったものを外に届ける実践を重視しています。"
-sourceUrl: "https://www.ai-garoop-school.com/"
+sourceUrl: "https://school.garoop.jp/"
 publishedAt: "2026-03-16T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop探校,発信鍛校,GaroopTV,SNS"

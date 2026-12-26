@@ -1,7 +1,7 @@
 ---
 title: "मिडिया प्रशिक्षणमा SNS र GaroopTV किन प्रयोग गरिन्छ"
 description: "Garoop School मा सामग्री बनाउनु मात्र होइन, बाहिर पुर्‍याउनु पनि प्रशिक्षणको भाग हो। त्यसैले SNS सँगै GaroopTV पनि प्रयोग गरिन्छ।"
-sourceUrl: "https://www.ai-garoop-school.com/"
+sourceUrl: "https://school.garoop.jp/"
 publishedAt: "2026-03-16T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop School,Media Training,GaroopTV,SNS"

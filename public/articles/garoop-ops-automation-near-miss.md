@@ -1,7 +1,7 @@
 ---
 title: "自動化して一番よかったのは、時間が浮いたことではなく「事故りかけた」ことでした"
 description: "今回は「社内オペレーションの自動化」について書きます。うまくいった話ではなく、危なかった話が中心です。中小企業基盤整備機構が2026年3月に公表した実態調査によると、中小企業のAI導入率は20.4％。"
-sourceUrl: "https://www.smrj.go.jp/research_case/questionnaire/fbrion0000002pjw-att/202603_AI_point.pdf"
+sourceUrl: "https://note.com/garoop_company/n/n38a31c9bda2a"
 publishedAt: "2026-08-25T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/garoop-ops-automation-near-miss.jpg?v=6eb167b4"
 hashtags: "Garoop公式ブログ,生成AI,業務自動化,スタートアップ,長崎"

@@ -1,7 +1,7 @@
 ---
 title: "Pourquoi la formation media utilise aussi GaroopTV"
 description: "Chez Garoop, publier fait partie de l'entrainement. C'est pourquoi la diffusion passe aussi par GaroopTV."
-sourceUrl: "https://www.ai-garoop-school.com/"
+sourceUrl: "https://school.garoop.jp/"
 publishedAt: "2026-03-16T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop,Media,GaroopTV,Reseaux"

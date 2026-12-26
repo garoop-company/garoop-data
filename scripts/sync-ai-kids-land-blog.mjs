@@ -198,7 +198,7 @@ async function readState() {
 async function fetchText(url) {
   const res = await fetch(url, {
     headers: {
-      "User-Agent": "ai-kids-land-note-sync/1.0 (+https://www.ai-garoop-school.com)",
+      "User-Agent": "ai-kids-land-note-sync/1.0 (+https://school.garoop.jp)",
     },
   });
 

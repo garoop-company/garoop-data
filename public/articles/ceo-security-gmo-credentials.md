@@ -1,7 +1,7 @@
 ---
 title: "サーバーに「鍵」を置かない：GMOの不正アクセスのお知らせを読んで、代表が大事だと思ったこと"
 description: "GMOインターネットグループの「お名前.com デスクトップクラウド」不正アクセスの公式発表をもとに、ログイン情報の置き場所と二要素認証の大切さを、Garoopの普段の守り方とあわせて代表・山下大貴が紹介します。"
-sourceUrl: "https://note.com/garoop_company"
+sourceUrl: "https://note.com/garoop_company/n/n4e04c5b46f5c"
 publishedAt: "2026-10-26T09:00:00+09:00"
 imageUrl: "https://data.garoop.jp/garoop-asset/blog/eyecatch/ceo-security-gmo-credentials.jpg?v=8e092569"
 hashtags: "セキュリティ,不正アクセス,二要素認証,パスワード管理,エンジニア,長崎,サイバーセキュリティ"

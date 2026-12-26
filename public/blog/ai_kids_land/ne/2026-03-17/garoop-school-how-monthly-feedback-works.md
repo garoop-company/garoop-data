@@ -1,7 +1,7 @@
 ---
 title: "Garoop School को मासिक फिडब्याक कसरी काम गर्छ"
 description: "Google Meet वा प्रत्यक्ष भेटमार्फत हुने मासिक फिडब्याकले Garoop School को सिकाइ चक्रमा कस्तो भूमिका खेल्छ भन्ने सारांश।"
-sourceUrl: "https://www.ai-garoop-school.com/events"
+sourceUrl: "https://school.garoop.jp/events"
 publishedAt: "2026-03-17T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/garuchan.png"
 hashtags: "Garoop School,Google Meet,फिडब्याक,सिकाइ डिजाइन"

@@ -1,7 +1,7 @@
 ---
 title: "为什么 Garoop 探校重视“每周一个输出”"
 description: "这篇文章整理了 Garoop 探校为什么不把学习停留在输入，而是把每周输出放在中心。"
-sourceUrl: "https://www.ai-garoop-school.com/school"
+sourceUrl: "https://school.garoop.jp/school"
 publishedAt: "2026-03-18T00:00:00.000Z"
 imageUrl: "https://d3ez7mat4qd439.cloudfront.net/summary_image/garoop_school.webp"
 hashtags: "Garoop探校,生成式AI,输出,儿童教育"
